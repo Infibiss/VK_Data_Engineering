@@ -1,0 +1,290 @@
+[
+  {
+    "path": "bronze/vacancies/data/.00000-1-2dfa72c4-e348-4b3d-bde3-69b7c2e1518a-0-00001.parquet.crc",
+    "bytes": 1420320
+  },
+  {
+    "path": "bronze/vacancies/data/00000-1-2dfa72c4-e348-4b3d-bde3-69b7c2e1518a-0-00001.parquet",
+    "bytes": 181799905
+  },
+  {
+    "path": "bronze/vacancies/metadata/.1c6a1914-39e6-49b5-b50e-83942a051682-m0.avro.crc",
+    "bytes": 76
+  },
+  {
+    "path": "bronze/vacancies/metadata/.snap-1939703792049764491-1-1c6a1914-39e6-49b5-b50e-83942a051682.avro.crc",
+    "bytes": 44
+  },
+  {
+    "path": "bronze/vacancies/metadata/.v1.metadata.json.crc",
+    "bytes": 44
+  },
+  {
+    "path": "bronze/vacancies/metadata/.version-hint.text.crc",
+    "bytes": 12
+  },
+  {
+    "path": "bronze/vacancies/metadata/1c6a1914-39e6-49b5-b50e-83942a051682-m0.avro",
+    "bytes": 8704
+  },
+  {
+    "path": "bronze/vacancies/metadata/snap-1939703792049764491-1-1c6a1914-39e6-49b5-b50e-83942a051682.avro",
+    "bytes": 4485
+  },
+  {
+    "path": "bronze/vacancies/metadata/v1.metadata.json",
+    "bytes": 4446
+  },
+  {
+    "path": "bronze/vacancies/metadata/version-hint.text",
+    "bytes": 1
+  },
+  {
+    "path": "gold/skill_stacks/data/.00000-201-5158b49c-75ab-4c61-aa76-e89f11d4bb8e-0-00001.parquet.crc",
+    "bytes": 700
+  },
+  {
+    "path": "gold/skill_stacks/data/.00000-206-9d6389e8-d419-410a-889f-424ed91d9123-0-00001.parquet.crc",
+    "bytes": 704
+  },
+  {
+    "path": "gold/skill_stacks/data/.00001-202-5158b49c-75ab-4c61-aa76-e89f11d4bb8e-0-00001.parquet.crc",
+    "bytes": 704
+  },
+  {
+    "path": "gold/skill_stacks/data/.00001-207-9d6389e8-d419-410a-889f-424ed91d9123-0-00001.parquet.crc",
+    "bytes": 708
+  },
+  {
+    "path": "gold/skill_stacks/data/.00002-203-5158b49c-75ab-4c61-aa76-e89f11d4bb8e-0-00001.parquet.crc",
+    "bytes": 716
+  },
+  {
+    "path": "gold/skill_stacks/data/.00002-208-9d6389e8-d419-410a-889f-424ed91d9123-0-00001.parquet.crc",
+    "bytes": 720
+  },
+  {
+    "path": "gold/skill_stacks/data/.00003-204-5158b49c-75ab-4c61-aa76-e89f11d4bb8e-0-00001.parquet.crc",
+    "bytes": 696
+  },
+  {
+    "path": "gold/skill_stacks/data/.00003-209-9d6389e8-d419-410a-889f-424ed91d9123-0-00001.parquet.crc",
+    "bytes": 704
+  },
+  {
+    "path": "gold/skill_stacks/data/00000-201-5158b49c-75ab-4c61-aa76-e89f11d4bb8e-0-00001.parquet",
+    "bytes": 88108
+  },
+  {
+    "path": "gold/skill_stacks/data/00000-206-9d6389e8-d419-410a-889f-424ed91d9123-0-00001.parquet",
+    "bytes": 88718
+  },
+  {
+    "path": "gold/skill_stacks/data/00001-202-5158b49c-75ab-4c61-aa76-e89f11d4bb8e-0-00001.parquet",
+    "bytes": 88910
+  },
+  {
+    "path": "gold/skill_stacks/data/00001-207-9d6389e8-d419-410a-889f-424ed91d9123-0-00001.parquet",
+    "bytes": 89519
+  },
+  {
+    "path": "gold/skill_stacks/data/00002-203-5158b49c-75ab-4c61-aa76-e89f11d4bb8e-0-00001.parquet",
+    "bytes": 90174
+  },
+  {
+    "path": "gold/skill_stacks/data/00002-208-9d6389e8-d419-410a-889f-424ed91d9123-0-00001.parquet",
+    "bytes": 90782
+  },
+  {
+    "path": "gold/skill_stacks/data/00003-204-5158b49c-75ab-4c61-aa76-e89f11d4bb8e-0-00001.parquet",
+    "bytes": 88053
+  },
+  {
+    "path": "gold/skill_stacks/data/00003-209-9d6389e8-d419-410a-889f-424ed91d9123-0-00001.parquet",
+    "bytes": 88690
+  },
+  {
+    "path": "gold/skill_stacks/metadata/.82e04d0e-981a-40d3-b246-a4d590c6ecb0-m0.avro.crc",
+    "bytes": 68
+  },
+  {
+    "path": "gold/skill_stacks/metadata/.82e04d0e-981a-40d3-b246-a4d590c6ecb0-m1.avro.crc",
+    "bytes": 68
+  },
+  {
+    "path": "gold/skill_stacks/metadata/.8569b2d3-e336-420e-a60b-c521aed053a2-m0.avro.crc",
+    "bytes": 68
+  },
+  {
+    "path": "gold/skill_stacks/metadata/.snap-4249545529089216401-1-8569b2d3-e336-420e-a60b-c521aed053a2.avro.crc",
+    "bytes": 44
+  },
+  {
+    "path": "gold/skill_stacks/metadata/.snap-5258422375659218057-1-82e04d0e-981a-40d3-b246-a4d590c6ecb0.avro.crc",
+    "bytes": 44
+  },
+  {
+    "path": "gold/skill_stacks/metadata/.v1.metadata.json.crc",
+    "bytes": 32
+  },
+  {
+    "path": "gold/skill_stacks/metadata/.v2.metadata.json.crc",
+    "bytes": 32
+  },
+  {
+    "path": "gold/skill_stacks/metadata/.v3.metadata.json.crc",
+    "bytes": 44
+  },
+  {
+    "path": "gold/skill_stacks/metadata/.version-hint.text.crc",
+    "bytes": 12
+  },
+  {
+    "path": "gold/skill_stacks/metadata/82e04d0e-981a-40d3-b246-a4d590c6ecb0-m0.avro",
+    "bytes": 7339
+  },
+  {
+    "path": "gold/skill_stacks/metadata/82e04d0e-981a-40d3-b246-a4d590c6ecb0-m1.avro",
+    "bytes": 7341
+  },
+  {
+    "path": "gold/skill_stacks/metadata/8569b2d3-e336-420e-a60b-c521aed053a2-m0.avro",
+    "bytes": 7336
+  },
+  {
+    "path": "gold/skill_stacks/metadata/snap-4249545529089216401-1-8569b2d3-e336-420e-a60b-c521aed053a2.avro",
+    "bytes": 4484
+  },
+  {
+    "path": "gold/skill_stacks/metadata/snap-5258422375659218057-1-82e04d0e-981a-40d3-b246-a4d590c6ecb0.avro",
+    "bytes": 4517
+  },
+  {
+    "path": "gold/skill_stacks/metadata/v1.metadata.json",
+    "bytes": 2808
+  },
+  {
+    "path": "gold/skill_stacks/metadata/v2.metadata.json",
+    "bytes": 3058
+  },
+  {
+    "path": "gold/skill_stacks/metadata/v3.metadata.json",
+    "bytes": 4431
+  },
+  {
+    "path": "gold/skill_stacks/metadata/version-hint.text",
+    "bytes": 1
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2023-12/.00002-8-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00002.parquet.crc",
+    "bytes": 1396
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2023-12/00002-8-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00002.parquet",
+    "bytes": 177489
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-01/.00000-6-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00001.parquet.crc",
+    "bytes": 1416
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-01/00000-6-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00001.parquet",
+    "bytes": 180103
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-02/.00002-8-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00001.parquet.crc",
+    "bytes": 2440
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-02/00002-8-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00001.parquet",
+    "bytes": 311045
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-03/.00000-6-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00003.parquet.crc",
+    "bytes": 3528
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-03/00000-6-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00003.parquet",
+    "bytes": 450459
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-04/.00000-6-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00004.parquet.crc",
+    "bytes": 1184
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-04/00000-6-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00004.parquet",
+    "bytes": 150053
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-05/.00001-7-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00002.parquet.crc",
+    "bytes": 1524
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-05/00001-7-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00002.parquet",
+    "bytes": 193636
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-06/.00002-8-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00003.parquet.crc",
+    "bytes": 1200
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-06/00002-8-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00003.parquet",
+    "bytes": 152213
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-07/.00001-7-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00003.parquet.crc",
+    "bytes": 2000
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-07/00001-7-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00003.parquet",
+    "bytes": 254645
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-08/.00000-6-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00002.parquet.crc",
+    "bytes": 4192
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-08/00000-6-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00002.parquet",
+    "bytes": 535300
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-09/.00001-7-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00001.parquet.crc",
+    "bytes": 2844
+  },
+  {
+    "path": "silver/vacancies/data/publication_date_month=2024-09/00001-7-b62a7050-42d5-4faa-8fb6-a14b675875b9-0-00001.parquet",
+    "bytes": 362866
+  },
+  {
+    "path": "silver/vacancies/metadata/.0afce662-87c9-419d-80a4-ef341298f2b7-m0.avro.crc",
+    "bytes": 132
+  },
+  {
+    "path": "silver/vacancies/metadata/.snap-430669423281051838-1-0afce662-87c9-419d-80a4-ef341298f2b7.avro.crc",
+    "bytes": 44
+  },
+  {
+    "path": "silver/vacancies/metadata/.v1.metadata.json.crc",
+    "bytes": 68
+  },
+  {
+    "path": "silver/vacancies/metadata/.version-hint.text.crc",
+    "bytes": 12
+  },
+  {
+    "path": "silver/vacancies/metadata/0afce662-87c9-419d-80a4-ef341298f2b7-m0.avro",
+    "bytes": 15768
+  },
+  {
+    "path": "silver/vacancies/metadata/snap-430669423281051838-1-0afce662-87c9-419d-80a4-ef341298f2b7.avro",
+    "bytes": 4495
+  },
+  {
+    "path": "silver/vacancies/metadata/v1.metadata.json",
+    "bytes": 7258
+  },
+  {
+    "path": "silver/vacancies/metadata/version-hint.text",
+    "bytes": 1
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "counts": {
+    "missing_required": 0,
+    "invalid_or_future_date": 0,
+    "invalid_salary_number": 0,
+    "reversed_salary_bounds": 0,
+    "salary_outside_range": 3,
+    "invalid_normalized_skills": 0,
+    "unknown_gross": 0,
+    "non_ruble_salary": 124,
+    "duplicate_identity_groups": 0,
+    "selected_rows": 3640,
+    "with_skills": 2709,
+    "legacy_salary_rows": 977,
+    "net_salary_rows": 1225,
+    "gross_converted_rows": 251
+  },
+  "examples": {
+    "missing_required": [],
+    "invalid_or_future_date": [],
+    "invalid_salary_number": [],
+    "reversed_salary_bounds": [],
+    "salary_outside_range": [
+      {
+        "source": "hh",
+        "vacancy_id": "91861600",
+        "name": "IOS Разработчик (Senior, Team Lead)",
+        "published_at": "2024-01-18",
+        "salary_from": "1500",
+        "salary_to": null,
+        "currency": "RUR",
+        "gross": "false",
+        "candidate_salary_net": 1500.0,
+        "salary_net": null
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "98415612",
+        "name": "IOs разработчик, SwiftUI - практика",
+        "published_at": "2024-05-05",
+        "salary_from": null,
+        "salary_to": "1",
+        "currency": "RUR",
+        "gross": "false",
+        "candidate_salary_net": 1.0,
+        "salary_net": null
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "90982053",
+        "name": "Android разработчика (Senior)",
+        "published_at": "2023-12-25",
+        "salary_from": "1500",
+        "salary_to": "2000",
+        "currency": "RUR",
+        "gross": "false",
+        "candidate_salary_net": 1750.0,
+        "salary_net": null
+      }
+    ],
+    "invalid_normalized_skills": [],
+    "unknown_gross": [],
+    "non_ruble_salary": [
+      {
+        "source": "hh",
+        "vacancy_id": "91847502",
+        "name": "IOS разработчик",
+        "published_at": "2024-01-18",
+        "salary_from": "800",
+        "salary_to": "1500",
+        "currency": "USD",
+        "gross": "false",
+        "candidate_salary_net": null,
+        "salary_net": null
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "89687848",
+        "name": "Dart/Flutter developer",
+        "published_at": "2024-01-03",
+        "salary_from": "2000",
+        "salary_to": null,
+        "currency": "EUR",
+        "gross": "false",
+        "candidate_salary_net": null,
+        "salary_net": null
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "90651046",
+        "name": "React Native & Blockchain developer",
+        "published_at": "2024-01-03",
+        "salary_from": "3000",
+        "salary_to": null,
+        "currency": "USD",
+        "gross": "true",
+        "candidate_salary_net": null,
+        "salary_net": null
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "92296564",
+        "name": "Senior Full-stack Laravel разработчик + React Native либо Flutter",
+        "published_at": "2024-01-31",
+        "salary_from": "3000",
+        "salary_to": "5000",
+        "currency": "USD",
+        "gross": "true",
+        "candidate_salary_net": null,
+        "salary_net": null
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "94357625",
+        "name": "Android разработчик (удаленная работа) проектная занятость",
+        "published_at": "2024-03-06",
+        "salary_from": "2000",
+        "salary_to": null,
+        "currency": "USD",
+        "gross": "false",
+        "candidate_salary_net": null,
+        "salary_net": null
+      }
+    ]
+  },
+  "policy": "Keep vacancies and flags; null invalid salaries and dates; do not impute FX or tax flag.",
+  "tax_assumption": "For the 2024 dataset gross=true means 13% NDFL: net=gross*0.87."
+}

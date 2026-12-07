@@ -1,0 +1,357 @@
+{
+  "totals": {
+    "groups": 71542,
+    "newly_visible_medians": 654,
+    "old_visible_medians": 143,
+    "new_visible_medians": 797,
+    "changed_existing_medians": 0
+  },
+  "by_stack_size": [
+    {
+      "stack_size": 1,
+      "groups": 980,
+      "newly_visible_medians": 52
+    },
+    {
+      "stack_size": 2,
+      "groups": 11714,
+      "newly_visible_medians": 252
+    },
+    {
+      "stack_size": 3,
+      "groups": 58848,
+      "newly_visible_medians": 350
+    }
+  ],
+  "examples": [
+    {
+      "stack_size": 1,
+      "skills": [
+        "coroutines"
+      ],
+      "frequency": 106,
+      "n_salary": 21,
+      "old_median": null,
+      "new_median": 270000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "coroutines",
+        "kotlin"
+      ],
+      "frequency": 98,
+      "n_salary": 20,
+      "old_median": null,
+      "new_median": 270000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "mvvm",
+        "swift"
+      ],
+      "frequency": 95,
+      "n_salary": 24,
+      "old_median": null,
+      "new_median": 143115.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "mvp"
+      ],
+      "frequency": 91,
+      "n_salary": 29,
+      "old_median": null,
+      "new_median": 140000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "jetpack compose"
+      ],
+      "frequency": 88,
+      "n_salary": 25,
+      "old_median": null,
+      "new_median": 260000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "jetpack compose",
+        "kotlin"
+      ],
+      "frequency": 80,
+      "n_salary": 21,
+      "old_median": null,
+      "new_median": 252300.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "android studio"
+      ],
+      "frequency": 76,
+      "n_salary": 27,
+      "old_median": null,
+      "new_median": 100000.0
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "ios",
+        "mvvm",
+        "swift"
+      ],
+      "frequency": 76,
+      "n_salary": 17,
+      "old_median": null,
+      "new_median": 156600.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "android",
+        "coroutines"
+      ],
+      "frequency": 72,
+      "n_salary": 11,
+      "old_median": null,
+      "new_median": 270000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "git",
+        "английский язык"
+      ],
+      "frequency": 71,
+      "n_salary": 28,
+      "old_median": null,
+      "new_median": 145000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "mvp",
+        "mvvm"
+      ],
+      "frequency": 71,
+      "n_salary": 22,
+      "old_median": null,
+      "new_median": 110000.0
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "android",
+        "coroutines",
+        "kotlin"
+      ],
+      "frequency": 69,
+      "n_salary": 11,
+      "old_median": null,
+      "new_median": 270000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "gradle"
+      ],
+      "frequency": 69,
+      "n_salary": 16,
+      "old_median": null,
+      "new_median": 190000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "kotlin",
+        "solid"
+      ],
+      "frequency": 67,
+      "n_salary": 22,
+      "old_median": null,
+      "new_median": 140250.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "ci/cd"
+      ],
+      "frequency": 66,
+      "n_salary": 26,
+      "old_median": null,
+      "new_median": 187000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "swift",
+        "swiftui"
+      ],
+      "frequency": 66,
+      "n_salary": 21,
+      "old_median": null,
+      "new_median": 165000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "android",
+        "английский язык"
+      ],
+      "frequency": 65,
+      "n_salary": 27,
+      "old_median": null,
+      "new_median": 160000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "android sdk",
+        "retrofit"
+      ],
+      "frequency": 64,
+      "n_salary": 27,
+      "old_median": null,
+      "new_median": 130500.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "kotlin",
+        "mvp"
+      ],
+      "frequency": 64,
+      "n_salary": 24,
+      "old_median": null,
+      "new_median": 110000.0
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "android",
+        "android sdk",
+        "ооп"
+      ],
+      "frequency": 63,
+      "n_salary": 29,
+      "old_median": null,
+      "new_median": 130000.0
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "react",
+        "react native",
+        "typescript"
+      ],
+      "frequency": 63,
+      "n_salary": 29,
+      "old_median": null,
+      "new_median": 156600.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "gradle",
+        "kotlin"
+      ],
+      "frequency": 62,
+      "n_salary": 15,
+      "old_median": null,
+      "new_median": 190000.0
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "android sdk",
+        "kotlin",
+        "retrofit"
+      ],
+      "frequency": 61,
+      "n_salary": 26,
+      "old_median": null,
+      "new_median": 140250.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "android sdk",
+        "rxjava"
+      ],
+      "frequency": 61,
+      "n_salary": 29,
+      "old_median": null,
+      "new_median": 150000.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "android studio",
+        "kotlin"
+      ],
+      "frequency": 61,
+      "n_salary": 21,
+      "old_median": null,
+      "new_median": 95700.0
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "java",
+        "kotlin",
+        "rxjava"
+      ],
+      "frequency": 61,
+      "n_salary": 29,
+      "old_median": null,
+      "new_median": 130500.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "mvc"
+      ],
+      "frequency": 60,
+      "n_salary": 29,
+      "old_median": null,
+      "new_median": 110000.0
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "android sdk",
+        "java",
+        "ооп"
+      ],
+      "frequency": 59,
+      "n_salary": 25,
+      "old_median": null,
+      "new_median": 150000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "clean architecture"
+      ],
+      "frequency": 59,
+      "n_salary": 20,
+      "old_median": null,
+      "new_median": 195700.0
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "ios",
+        "swiftui"
+      ],
+      "frequency": 59,
+      "n_salary": 20,
+      "old_median": null,
+      "new_median": 167500.0
+    }
+  ]
+}

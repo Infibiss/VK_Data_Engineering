@@ -1,0 +1,355 @@
+{
+  "bronze.vacancies": {
+    "metadata_location": "file:/Users/infibiss/Desktop/VK/HW6/.runtime/warehouse/bronze/vacancies/metadata/v1.metadata.json",
+    "schema": "table {\n  1: source: optional string\n  2: vacancy_id: optional string\n  3: status: optional string\n  4: snapshot_date: optional string\n  5: published_at: optional string\n  6: area: optional string\n  7: employer_id: optional string\n  8: employer_inn: optional string\n  9: employer_ogrn: optional string\n  10: employer_name: optional string\n  11: name: optional string\n  12: role: optional string\n  13: sphere: optional string\n  14: salary_from: optional string\n  15: salary_to: optional string\n  16: currency: optional string\n  17: gross: optional string\n  18: experience: optional string\n  19: schedule: optional string\n  20: employment: optional string\n  21: key_skills: optional string\n  22: description: optional string\n  23: url: optional string\n}",
+    "partition_spec": "[]",
+    "current_snapshot_id": 1939703792049764491,
+    "snapshot_ids": [
+      1939703792049764491
+    ],
+    "refs": {
+      "main": {
+        "snapshot-id": 1939703792049764491,
+        "type": "branch"
+      }
+    },
+    "sample": [
+      {
+        "source": "hh",
+        "vacancy_id": "106654617",
+        "status": "not_active",
+        "snapshot_date": "2024-09-03",
+        "published_at": "2024-09-02",
+        "area": "Краснодар",
+        "employer_id": "4105707",
+        "employer_inn": null,
+        "employer_ogrn": "1197325010211",
+        "employer_name": null,
+        "name": "Python Backend Developer",
+        "role": "Программист, разработчик",
+        "sphere": null,
+        "salary_from": null,
+        "salary_to": null,
+        "currency": null,
+        "gross": null,
+        "experience": "От 3 до 6 лет",
+        "schedule": "Удаленная работа",
+        "employment": "Полная занятость",
+        "key_skills": "Python; PostgreSQL; Django Framework",
+        "description": "В Nord Clan мы занимаемся разработкой решений и алгоритмов машинного зрения, создаем высоконагруженные интеграционные проекты, системы дистанционного обслуживания для лидеров рынка. Нам доверяют ЦИАН, Банки.ру, Dostaевский, Wildberries, Naumen, Ренессанс, TuTu.ru и др. А еще, Nord Clan - это профессионалы своего дела, дружная команда, крутое руководство и постоянное развитие, входим в реестр аккредитованных МинЦифры организаций, осуществляющих деятельность в области информационных технологий. Вам важно: опыт работы в качестве Python developer от 3-ех лет; знание фреймворков Django, FastApi или Flask; знание Apache Airflow, Kafka (или Rabbit MQ); опыт работы с PostgreSQL; понимание принципов и опыт разработки ООП, SOLID, понимание принципов и опыт разработки ассинхронного кода (циклов событий); опыт разработки веб-приложений (понимание HTTP-протокола); опыт разработки API, написания unit-тестов; опыт работы с Jira/Confluence; умение оценивать сроки и декомпозировать задачи; опыт работы с Docker, GitLab CI, OpenShift или Kubernetes. Мы предлагаем: Полностью белая ЗП, трудоустройство по ТК РФ, аккредитация (отсрочка от армии, льготная ипотека); Гибкое начало рабочего дня, соблюдение производственного календаря РФ; Обучение внутри компании, индивидуальный план развития, менторство; Большой уютный офис (Ульяновск, Санкт- Петербург); Интересные задачи, работа с крупными клиентами и долгосрочными проектами; Возможность карьерного роста, минимум бюрократии; Насыщенная корпоративная жизнь. Мы устраиваем совместные выезды на природу, обмениваемся опытом на митапах, готовим внутренние доклады, ведем блоги на хабр и vc, записываем подкасты, посещаем конференции. Благодарим за внимание к нашей вакансии и будем рады ответить на вопросы! При отклике оставьте, пожалуйста, свой ник в телеграм. Так у нашего HR точно будет возможность связаться с вами",
+        "url": "https://hh.ru/vacancy/106654617"
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "93502358",
+        "status": "not_active",
+        "snapshot_date": "2024-08-23",
+        "published_at": "2024-02-20",
+        "area": "Омск",
+        "employer_id": "137955",
+        "employer_inn": "7500018249",
+        "employer_ogrn": "1247500002122",
+        "employer_name": null,
+        "name": "Специалист по внедрению 1С",
+        "role": "Системный аналитик",
+        "sphere": null,
+        "salary_from": "160000",
+        "salary_to": null,
+        "currency": "RUR",
+        "gross": "false",
+        "experience": "От 3 до 6 лет",
+        "schedule": "Полный день",
+        "employment": "Полная занятость",
+        "key_skills": null,
+        "description": "Требования: наличие высшего образования опыт работы консультантом 1С:ERP, наличие сертификатов о прохождении обучения 1С-ERP опыт внедрения программных продуктов платформы 1С знание основ БУ, НУ, МСФО, Складского учета опыт проведения обучения пользователей работе в программных продуктах 1C, написания инструкций и методологических указаний навыки исследования, анализа и описания бизнес-процессов производства навык составления технических заданий и тестирования доработок ПО, анализа причин и описания ошибок продвинутый уровень навыков работы с ПК и ПО",
+        "url": "https://hh.ru/vacancy/93502358"
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "91090091",
+        "status": "not_active",
+        "snapshot_date": "2024-08-23",
+        "published_at": "2024-02-25",
+        "area": "Москва",
+        "employer_id": "137955",
+        "employer_inn": "7500018249",
+        "employer_ogrn": "1247500002122",
+        "employer_name": null,
+        "name": "Сетевой инженер (ведущий инженер отдела сетевых технологий)",
+        "role": "Сетевой инженер",
+        "sphere": null,
+        "salary_from": null,
+        "salary_to": null,
+        "currency": null,
+        "gross": null,
+        "experience": "От 1 года до 3 лет",
+        "schedule": "Полный день",
+        "employment": "Полная занятость",
+        "key_skills": "Linux; Wifi networks; STP; IPSec; Networking; VLAN; Настройка сетевых подключений; Администрирование сетевого оборудования; Cisco; TCP/IP; Сетевые технологии; Продвинутый пользователь ПК; Маршрутизация динамическая; Информационные технологии; VPN",
+        "description": "Задачи: Сопровождение, развитие, обеспечение бесперебойной работы и повышение защищенности сетевой инфраструктуры; Разработка технических решений и составление технических заданий в части сетевой инфраструктуры; Документирование дизайна сети; Настройка маршрутизирующего и коммутирующего оборудования Cisco, Huawei, Zyxel, Eltex; Настройка оборудования беспроводного доступа Eltex; Настройка оборудования межсетевого экранирования и организации защищенных каналов передачи данных (АПКШ Континент, ViPNet Coordinator); Администрирование сети SDH-мультиплексоров BroadGate (BG) производства ECI Telecom. Требования: Высшее техническое образование; Опыт работы от года,готовы рассмотреть начинающих специалистов с минимальным опытом; Знания стека протоколов TCP/IP, протоколов динамической маршрутизации, принципов коммутации в сетях передачи данных, протокола STP, технологий обеспечения качества обслуживания, принципов работы сетевых служб (DNS, DHCP); Практический опыт эксплуатации, поиска и устранения неисправностей в маршрутизируемых территориально-распределённых сетях передачи данных; Практический опыт эксплуатации, поиска и устранения неисправностей в коммутируемых сетях передачи данных построенных с использованием технологий Ethernet, xDSL, WiFi; Понимание принципов работы и опыт настройки VPN-туннелей (IPSec, GRE, L2TP, OpenVPN); Опыт работы с оборудованием вендоров Cisco, Huawei, Zyxel, Eltex, Континент, VipNET (достаточно опыта с несколькими из перечисленных); Опыт базового администрирования, настройки, использования сетевых служб и сервисов ОС Linux. Дополнительные требования (будет преимуществом): Опыт построения и эксплуатации защищенных каналов передачи данных с использованием оборудования ViPNet Coordinator, АПКШ Континент; Опыт администрирования SDH-мультиплексоров. Мы предлагаем: Интересную работу на ведущем предприятии ракетно-космической отрасли. Оформление в соответствии с ТК РФ. Стабильный доход, официальную, своевременную оплату труда с ежегодной индексацией. Медицинское обслуживание в ведомственной поликлинике №2 ФМБА РФ. Иногородним работникам предоставляется проживание в общежитии в шаговой доступности от места работы (при наличии свободных мест, с частичной компенсацией расходов на проживание). Возможность участия в профессиональных конкурсах как внутри предприятия, так и по всей отрасли. Насыщенную корпоративную жизнь (спортивные мероприятия, конкурсы и т.д.). Для работников предприятия: Льготные путёвки в пансионат с лечением «Заря» (Подмосковье); Бесплатные занятия в спортивных секциях: баскетбол, волейбол, футбол, гандбол, большой теннис, настольный теннис, шахматы. Для детей работников: Льготное посещение детского садика. Частичную денежную компенсацию отдыха детей работников в оздоровительных лагерях в период летних и зимних каникул.",
+        "url": "https://hh.ru/vacancy/91090091"
+      }
+    ]
+  },
+  "silver.vacancies": {
+    "metadata_location": "file:/Users/infibiss/Desktop/VK/HW6/.runtime/warehouse/silver/vacancies/metadata/v1.metadata.json",
+    "schema": "table {\n  1: source: optional string\n  2: vacancy_id: optional string\n  3: status: optional string\n  4: snapshot_date: optional string\n  5: published_at: optional string\n  6: area: optional string\n  7: employer_id: optional string\n  8: employer_inn: optional string\n  9: employer_ogrn: optional string\n  10: employer_name: optional string\n  11: name: optional string\n  12: role: optional string\n  13: sphere: optional string\n  14: salary_from: optional string\n  15: salary_to: optional string\n  16: currency: optional string\n  17: gross: optional string\n  18: experience: optional string\n  19: schedule: optional string\n  20: employment: optional string\n  21: key_skills: optional string\n  22: description: optional string\n  23: url: optional string\n  24: vacancy_id_number: optional long\n  25: employer_id_number: optional long\n  26: publication_date: optional date\n  27: snapshot_day: optional date\n  28: salary_from_number: optional double\n  29: salary_to_number: optional double\n  30: salary_currency: optional string\n  31: salary_gross: optional boolean\n  32: skills: optional list<string>\n  33: positive_from: optional double\n  34: positive_to: optional double\n  35: salary_midpoint: optional double\n  36: legacy_salary: optional double\n  37: candidate_salary_net: optional double\n  38: dq_missing_required: optional boolean\n  39: dq_invalid_or_future_date: optional boolean\n  40: dq_invalid_salary_number: optional boolean\n  41: dq_reversed_salary_bounds: optional boolean\n  42: dq_salary_outside_range: optional boolean\n  43: dq_invalid_normalized_skills: optional boolean\n  44: dq_unknown_gross: optional boolean\n  45: dq_non_ruble_salary: optional boolean\n  46: salary_net: optional double\n}",
+    "partition_spec": "[\n  1000: publication_date_month: month(26)\n]",
+    "current_snapshot_id": 430669423281051838,
+    "snapshot_ids": [
+      430669423281051838
+    ],
+    "refs": {
+      "main": {
+        "snapshot-id": 430669423281051838,
+        "type": "branch"
+      }
+    },
+    "sample": [
+      {
+        "source": "hh",
+        "vacancy_id": "91337312",
+        "status": "not_active",
+        "snapshot_date": "2024-08-23",
+        "published_at": "2024-01-10",
+        "area": "Томск",
+        "employer_id": "1079129",
+        "employer_inn": null,
+        "employer_ogrn": "1107017014543",
+        "employer_name": null,
+        "name": "Системный программист Android",
+        "role": "Программист, разработчик",
+        "sphere": null,
+        "salary_from": "90000",
+        "salary_to": null,
+        "currency": "RUR",
+        "gross": "false",
+        "experience": "От 1 года до 3 лет",
+        "schedule": "Полный день",
+        "employment": "Полная занятость",
+        "key_skills": "Android",
+        "description": "Присоединяйся к нашей команде в качестве Системного инженер Android и воплоти свои навыки! Мы ищем талантливого системного инженера, специализирующегося на операционной системе Android. Ваша работа будет связана с настройкой и конфигурированием операционной системы, поддержкой системных компонентов Android. Ваша ответственность будет включать анализ требований наших приложений, настройку операционной системы Android в соответствии с этими требованиями, а также оптимизацию производительности и стабильности системы. Вы будете работать в тесном сотрудничестве с командой разработчиков, чтобы обеспечить оптимальную работу наших приложений на устройствах с операционной системой Android. Мы также предлагаем возможность исследования исходного кода Android OS и поиска нестандартных решений для обеспечения совместимости с различными версиями Android. Ваша экспертиза в настройке и конфигурировании операционной системы Android будет ценным ресурсом для нашей команды. Вы будете исследовать различные настройки и параметры операционной системы, чтобы обеспечить оптимальную производительность и совместимость с нашими приложениями. Вам также может потребоваться настраивать и оптимизировать различные системные сервисы и компоненты, чтобы обеспечить лучший опыт использования наших приложений. Требования: Опыт работы с операционной системой Android и глубокое понимание ее архитектуры и компонентов. Знание языка программирования Java и опыт разработки на Android SDK. Опыт работы с системными API и возможностью анализировать и исправлять ошибки в системных компонентах. Опыт настройки и конфигурирования операционной системы Android для оптимальной работы приложений. Понимание принципов многопоточного программирования и опыт работы с синхронизацией и оптимизацией производительности. Опыт работы с инструментами разработки и отладки Android, такими как Android Studio и ADB. Предпочтительные навыки: Знание языка программирования Kotlin. Опыт работы с NDK и разработкой нативных компонентов. Знание принципов безопасности и опыт работы с механизмами авторизации и шифрования в Android. Мы гарантируем интересные проекты, дружественную рабочую атмосферу и возможность постоянного профессионального роста. Присоединяйся к нам и стань частью команды, которая создает уникальные приложения! Оставь свое резюме с примерами работ, чтобы мы могли оценить твой потенциал. Мы ждем тебя! Мы предлагаем официальное трудоустройство в соответствии с Трудовым Кодексом РФ и белую заработную плату. У нас гибкий график работы, что поможет тебе совмещать работу с другими интересами. Ты будешь работать в команде профессионалов над уникальным и перспективным проектом. У нас есть возможности для профессионального роста и развития, так что ты сможешь раскрыть свой потенциал. И не забудь про интересные корпоративные мероприятия и выезды на природу, которые мы организуем для нашей команды. Присоединяйтесь к нашей команде в группе компаний INFOMATIX, которая является лидером в разработке цифровых сервисов для общественного транспорта. Мы работаем с 2010 года и предлагаем уникальные возможности для профессионального роста в инновационной сфере. Группа компаний INFOMATIX занимается исследованиями, разработкой (включая схемотехнику, приборостроение и программное обеспечение), серийным производством и сервисным обслуживанием программно-аппаратных решений для пассажирского транспорта. Мы гордимся нашими проектами, реализованными в более чем 7000 единиц общественного транспорта России, произведенных на заводах \"ПК Транспортные системы\", КАМАЗ, Группа ГАЗ, МАЗ, Волгабас. Наши решения уже успешно эксплуатируются в городском транспорте в Москве, Санкт-Петербурге, Калининграде, Саратове, Череповце, Липецке, Перми, Ижевске и Улан-Удэ.",
+        "url": "https://hh.ru/vacancy/91337312",
+        "vacancy_id_number": 91337312,
+        "employer_id_number": 1079129,
+        "publication_date": "2024-01-10",
+        "snapshot_day": "2024-08-23",
+        "salary_from_number": 90000.0,
+        "salary_to_number": null,
+        "salary_currency": "RUR",
+        "salary_gross": false,
+        "skills": [
+          "android"
+        ],
+        "positive_from": 90000.0,
+        "positive_to": null,
+        "salary_midpoint": 90000.0,
+        "legacy_salary": 90000.0,
+        "candidate_salary_net": 90000.0,
+        "dq_missing_required": false,
+        "dq_invalid_or_future_date": false,
+        "dq_invalid_salary_number": false,
+        "dq_reversed_salary_bounds": false,
+        "dq_salary_outside_range": false,
+        "dq_invalid_normalized_skills": false,
+        "dq_unknown_gross": false,
+        "dq_non_ruble_salary": false,
+        "salary_net": 90000.0
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "91662669",
+        "status": "not_active",
+        "snapshot_date": "2024-08-23",
+        "published_at": "2024-01-19",
+        "area": "Санкт-Петербург",
+        "employer_id": "3776",
+        "employer_inn": null,
+        "employer_ogrn": "1027700149124",
+        "employer_name": null,
+        "name": "Android разработчик [Умный дом]",
+        "role": "Программист, разработчик",
+        "sphere": null,
+        "salary_from": null,
+        "salary_to": null,
+        "currency": null,
+        "gross": null,
+        "experience": "От 3 до 6 лет",
+        "schedule": "Полный день",
+        "employment": "Полная занятость",
+        "key_skills": "Android; Kotlin; Room Service; MVVM; MVP; Cicerone; Dagger2",
+        "description": "МТС Digital – сердце цифровой экосистемы МТС. Облачные сервисы, суперкомпьютер, системы видеоаналитики, IoT, собственная лаборатория AI и 20+ петабайт данных, финтех, стриминг, гейминг, мобильные приложения. Каждый день мы работаем над тем, чтобы вывести мобильную и веб-разработку на новый уровень, благодаря сплоченным продуктовым командам и agile методологиям. МТС Умный Дом - это простой доступный сервис, повышающий безопасность и комфорт любого жилья, от съемной квартиры до собственного коттеджа. Сервис сочетает в себе возможность управления широким диапазонов систем и девайсов – от ставших уже привычными систем охранной сигнализации и камер видеонаблюдения до современных «умных» IoT устройств. Чем предстоит заниматься: Разрабатывать и поддерживать функционал Android приложения \"Умный дом\" (интеграция с датчиками температуры, влажности, кондиционерами); Исследовать и внедрять архитектурные решения и автоматизировать процессы (Текущую архитектуру MVP меняем на MVVM); Заниматься добавлением новых видов устройств, взаимодействовать с ними с помощью приложения; Объединять устройства в пользовательские сценарии и взаимодействовать с ними; Участвовать в Code Review. Что мы ждем от кандидата: Опыт коммерческой разработки под Android от 3-х лет; Знания и понимание принципов работы компонентов Android; Знание ООП, подходов Clean Architecture, принципов SOLID, шаблонов проектирования MVVM, MVI и MVP; Знание и понимание работы библиотек: RxJava2 или Coroutines, Retrofit, Room; Понимание принципов DI, знание одного из DI-фреймворков(Dagger2, Hilt). Что мы предлагаем: Собственную платформу MTS Ocean для получения ИТ-ресурсов, а это значит, что деплой, мониторинг, observability - не будут для вас проблемой, вы сможете сосредоточиться на фичах; Профессиональные гильдии инженеров по направлениям, чтобы поддерживать друг друга и обмениваться опытом; Внутреннюю площадку TechTalks для обмена опытом, дискуссий, развития навыков самопрезентации; Участие во внешних IT конференциях. Мы выступаем на HighLoad++, DataFest, Mobius, Test Driven Conf, Joker, DevOps, Матемаркетинг и даже проводим собственную конференцию по архитектуре Hello, conference! Полезные курсы и вебинары в корпоративном университете и электронные библиотеки. А еще: Медицинскую страховку с 1 месяца со 100% покрытием расходов, включая стоматологию, страхование жизни и здоровья в поездках за рубеж. А еще можно застраховать родственников с корпоративной скидкой; Доступ к сервису «Понимаю»: онлайн-консультации с психологом, юристом, экспертом по финансам или ЗОЖ; Корпоративный и командный психолог в офисе и массажный кабинет; Единую подписку МТС Premium — KION light в онлайн-кинотеатре KION, сервис МТС Music, 30 дней бесплатного пользования подпиской OZON Premium; Скидки и предложения от партнеров на фитнес, занятия английским и прочее.",
+        "url": "https://hh.ru/vacancy/91662669",
+        "vacancy_id_number": 91662669,
+        "employer_id_number": 3776,
+        "publication_date": "2024-01-19",
+        "snapshot_day": "2024-08-23",
+        "salary_from_number": null,
+        "salary_to_number": null,
+        "salary_currency": "",
+        "salary_gross": null,
+        "skills": [
+          "android",
+          "cicerone",
+          "dagger2",
+          "kotlin",
+          "mvp",
+          "mvvm",
+          "room service"
+        ],
+        "positive_from": null,
+        "positive_to": null,
+        "salary_midpoint": null,
+        "legacy_salary": null,
+        "candidate_salary_net": null,
+        "dq_missing_required": false,
+        "dq_invalid_or_future_date": false,
+        "dq_invalid_salary_number": false,
+        "dq_reversed_salary_bounds": false,
+        "dq_salary_outside_range": false,
+        "dq_invalid_normalized_skills": false,
+        "dq_unknown_gross": false,
+        "dq_non_ruble_salary": false,
+        "salary_net": null
+      },
+      {
+        "source": "hh",
+        "vacancy_id": "91922330",
+        "status": "not_active",
+        "snapshot_date": "2024-08-23",
+        "published_at": "2024-01-19",
+        "area": "Казань",
+        "employer_id": "6093775",
+        "employer_inn": null,
+        "employer_ogrn": "1176313014030",
+        "employer_name": null,
+        "name": "IOS Developer",
+        "role": "Программист, разработчик",
+        "sphere": null,
+        "salary_from": null,
+        "salary_to": null,
+        "currency": null,
+        "gross": null,
+        "experience": "От 3 до 6 лет",
+        "schedule": "Удаленная работа",
+        "employment": "Полная занятость",
+        "key_skills": null,
+        "description": "Мы – аутсорсинговая аккредитованная IT-компания Aston , разрабатываем программное обеспечение на заказ и оказываем услуги IT-аутсорсинга предприятиям, организациям и стартапам. Приоритетные направления – финансовые технологии, телеком, ритейл, недвижимость и другие. Среди наших клиентов – компании Тинькофф, Х5 Retail Group, Банки.ру, ВТБ Банк, Альфа Банк, Цифра и другие. Заказчик – крупнейшая телекоммуникационная компания в России и странах СНГ и ведущая IT-компания по предоставлению конвергентных технологических решений в сфере системной интеграции, интернета вещей, обработки данных и даже киберспорта. Проект: \"Умный дом\" - интеграция с датчиками температуры, влажности, кондиционерами. Чем предстоит заниматься? разрабатывать и поддерживать функциональность ios приложения \"Умный дом\" (интеграция с датчиками температуры, влажности, кондиционерами); исследовать и внедрять архитектурные решения и автоматизировать процессы; заниматься добавлением новых видов устройств, взаимодействовать с ними с помощью приложения; объединять устройства в пользовательские сценарии и взаимодействовать с ними; участвовать в Code Review. Чего мы ждем от специалиста? опыт работы в роли iOS Developer от 3-х лет знание Swift и RxSwift; опыт разработки IOS-приложений в команде разработчиков; опыт построения архитектуры ios приложений; умение верстать UI кодом, желательно в XIB/Storyboard; знания ООП и структур данных, понимание распространенных шаблонов проектирования; знание архитектурных паттернов MVP, VIPER, в особенности MVVM; знание принципов SOLID; понимание принципов работы мобильного приложения; понимание принципов DI и протокол-ориентированного программирования. Будет плюсом: опыт настройки CI/CD (Fastlane скрипты, умение работать с Gitlab\\Bitbucket Pipeline); опыт написания тестов (Quick, Nimble); опыт работы со сложными нетривиальными анимациями и UX сюжетами. Что мы предлагаем? Хорошая зарплата размер зарплаты обсуждаем отдельно с каждым кандидатом; доплачиваем за менторство, ведение обучающих курсов, ревью проектов и участие в других профактивностях компании. Развитие в профессии долгосрочные проекты от российских заказчиков; возможность выбирать или менять проект и пробовать себя в новых направлениях; прозрачная система Performance Review; ментор на все время работы в компании. Комфорт и свобода свободный релокейт между офисами компании; возможность выбирать формат работы: удаленный, из офиса или гибридный; комфортные офисы в городах-центрах разработки; поэтапная система адаптации новых сотрудников. Обучение корпоративный портал с материалами для изучения любого нового стека и повышения уровня по своей специальности и не только; участие в технических митапах и конференциях в качестве гостя и спикера. Социальный пакет медицинская страховка (+стоматология); частичная компенсация спортивных абонементов; компенсация расходов на оплату коворкинга; 3 sick-days в год; оплачиваемый бенч; оплачиваемый отпуск 28 дней в году; оплачиваемые больничные. Корпоративная жизнь корпоративы и тимбилдинги; детские праздники и мастер-классы с подарками и сладостями для семей сотрудников.",
+        "url": "https://hh.ru/vacancy/91922330",
+        "vacancy_id_number": 91922330,
+        "employer_id_number": 6093775,
+        "publication_date": "2024-01-19",
+        "snapshot_day": "2024-08-23",
+        "salary_from_number": null,
+        "salary_to_number": null,
+        "salary_currency": "",
+        "salary_gross": null,
+        "skills": [],
+        "positive_from": null,
+        "positive_to": null,
+        "salary_midpoint": null,
+        "legacy_salary": null,
+        "candidate_salary_net": null,
+        "dq_missing_required": false,
+        "dq_invalid_or_future_date": false,
+        "dq_invalid_salary_number": false,
+        "dq_reversed_salary_bounds": false,
+        "dq_salary_outside_range": false,
+        "dq_invalid_normalized_skills": false,
+        "dq_unknown_gross": false,
+        "dq_non_ruble_salary": false,
+        "salary_net": null
+      }
+    ]
+  },
+  "gold.skill_stacks": {
+    "metadata_location": "file:/Users/infibiss/Desktop/VK/HW6/.runtime/warehouse/gold/skill_stacks/metadata/v3.metadata.json",
+    "schema": "table {\n  1: stack_size: optional int\n  2: skills: optional list<string>\n  3: frequency: optional long\n  4: n_salary: optional long\n  5: median_salary: optional double\n  6: minimum_salary_observations: optional int\n}",
+    "partition_spec": "[]",
+    "current_snapshot_id": 5258422375659218057,
+    "snapshot_ids": [
+      4249545529089216401,
+      5258422375659218057
+    ],
+    "refs": {
+      "hw3": {
+        "snapshot-id": 4249545529089216401,
+        "type": "tag"
+      },
+      "main": {
+        "snapshot-id": 5258422375659218057,
+        "type": "branch"
+      }
+    },
+    "sample": [
+      {
+        "stack_size": 1,
+        "skills": [
+          ".net"
+        ],
+        "frequency": 1,
+        "n_salary": 0,
+        "median_salary": null,
+        "minimum_salary_observations": 10
+      },
+      {
+        "stack_size": 2,
+        "skills": [
+          ".net",
+          "xamarin"
+        ],
+        "frequency": 1,
+        "n_salary": 0,
+        "median_salary": null,
+        "minimum_salary_observations": 10
+      },
+      {
+        "stack_size": 3,
+        "skills": [
+          ".net core",
+          ".net framework",
+          "git"
+        ],
+        "frequency": 1,
+        "n_salary": 1,
+        "median_salary": null,
+        "minimum_salary_observations": 10
+      }
+    ],
+    "hw3_sample": [
+      {
+        "stack_size": 1,
+        "skills": [
+          ".net"
+        ],
+        "frequency": 1,
+        "n_salary": 0,
+        "median_salary": null,
+        "minimum_salary_observations": 30
+      },
+      {
+        "stack_size": 2,
+        "skills": [
+          ".net",
+          "xamarin"
+        ],
+        "frequency": 1,
+        "n_salary": 0,
+        "median_salary": null,
+        "minimum_salary_observations": 30
+      },
+      {
+        "stack_size": 3,
+        "skills": [
+          ".net core",
+          ".net framework",
+          "git"
+        ],
+        "frequency": 1,
+        "n_salary": 1,
+        "median_salary": null,
+        "minimum_salary_observations": 30
+      }
+    ]
+  }
+}

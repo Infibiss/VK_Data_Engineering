@@ -1,0 +1,12 @@
+PyIceberg — gold.skill_stacks
+snapshot_id | parent_id | operation
+4249545529089216401 | None | append
+5258422375659218057 | 4249545529089216401 | overwrite
+tag hw3 = 4249545529089216401
+current = 5258422375659218057
+hw3: rows = 71542 medians = 143
+new: rows = 71542 medians = 797
+New visible medians = 654
+Silver = 3640 rows, partition: [
+  1000: publication_date_month: month(26)
+]

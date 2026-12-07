@@ -1,0 +1,578 @@
+{
+  "all_groups": [
+    {
+      "stack_size": 1,
+      "groups": 980,
+      "legacy_differences": 0,
+      "occurrences": 14760,
+      "net_salary_count_changed_groups": 200,
+      "net_median_changed_groups": 170,
+      "old_threshold_suppressed_groups": 513
+    },
+    {
+      "stack_size": 2,
+      "groups": 11714,
+      "legacy_differences": 0,
+      "occurrences": 46585,
+      "net_salary_count_changed_groups": 1776,
+      "net_median_changed_groups": 1587,
+      "old_threshold_suppressed_groups": 5954
+    },
+    {
+      "stack_size": 3,
+      "groups": 58848,
+      "legacy_differences": 0,
+      "occurrences": 123896,
+      "net_salary_count_changed_groups": 8022,
+      "net_median_changed_groups": 7643,
+      "old_threshold_suppressed_groups": 29495
+    }
+  ],
+  "top10": [
+    {
+      "skills": [
+        "android"
+      ],
+      "stack_size": 1,
+      "frequency": 1156,
+      "n_salary": 459,
+      "exact_median_salary": 160000.0,
+      "legacy_n_salary": 369,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 1156,
+      "reference_n_salary": 369,
+      "reference_median": 150000.0,
+      "rank": 1,
+      "gold_hw3_median": 160000.0,
+      "gold_new_median": 160000.0
+    },
+    {
+      "skills": [
+        "kotlin"
+      ],
+      "stack_size": 1,
+      "frequency": 1063,
+      "n_salary": 336,
+      "exact_median_salary": 187920.0,
+      "legacy_n_salary": 259,
+      "legacy_median_salary": 180000.0,
+      "reference_frequency": 1063,
+      "reference_n_salary": 259,
+      "reference_median": 180000.0,
+      "rank": 2,
+      "gold_hw3_median": 187920.0,
+      "gold_new_median": 187920.0
+    },
+    {
+      "skills": [
+        "ios"
+      ],
+      "stack_size": 1,
+      "frequency": 884,
+      "n_salary": 355,
+      "exact_median_salary": 150000.0,
+      "legacy_n_salary": 302,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 884,
+      "reference_n_salary": 302,
+      "reference_median": 150000.0,
+      "rank": 3,
+      "gold_hw3_median": 150000.0,
+      "gold_new_median": 150000.0
+    },
+    {
+      "skills": [
+        "git"
+      ],
+      "stack_size": 1,
+      "frequency": 820,
+      "n_salary": 379,
+      "exact_median_salary": 150000.0,
+      "legacy_n_salary": 293,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 820,
+      "reference_n_salary": 293,
+      "reference_median": 150000.0,
+      "rank": 4,
+      "gold_hw3_median": 150000.0,
+      "gold_new_median": 150000.0
+    },
+    {
+      "skills": [
+        "swift"
+      ],
+      "stack_size": 1,
+      "frequency": 704,
+      "n_salary": 204,
+      "exact_median_salary": 170000.0,
+      "legacy_n_salary": 181,
+      "legacy_median_salary": 170000.0,
+      "reference_frequency": 704,
+      "reference_n_salary": 181,
+      "reference_median": 170000.0,
+      "rank": 5,
+      "gold_hw3_median": 170000.0,
+      "gold_new_median": 170000.0
+    },
+    {
+      "skills": [
+        "android sdk"
+      ],
+      "stack_size": 1,
+      "frequency": 609,
+      "n_salary": 209,
+      "exact_median_salary": 170000.0,
+      "legacy_n_salary": 153,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 609,
+      "reference_n_salary": 153,
+      "reference_median": 150000.0,
+      "rank": 6,
+      "gold_hw3_median": 170000.0,
+      "gold_new_median": 170000.0
+    },
+    {
+      "skills": [
+        "java"
+      ],
+      "stack_size": 1,
+      "frequency": 584,
+      "n_salary": 206,
+      "exact_median_salary": 156125.0,
+      "legacy_n_salary": 168,
+      "legacy_median_salary": 160000.0,
+      "reference_frequency": 584,
+      "reference_n_salary": 168,
+      "reference_median": 160000.0,
+      "rank": 7,
+      "gold_hw3_median": 156125.0,
+      "gold_new_median": 156125.0
+    },
+    {
+      "skills": [
+        "flutter"
+      ],
+      "stack_size": 1,
+      "frequency": 428,
+      "n_salary": 213,
+      "exact_median_salary": 135000.0,
+      "legacy_n_salary": 171,
+      "legacy_median_salary": 135000.0,
+      "reference_frequency": 428,
+      "reference_n_salary": 171,
+      "reference_median": 135000.0,
+      "rank": 8,
+      "gold_hw3_median": 135000.0,
+      "gold_new_median": 135000.0
+    },
+    {
+      "skills": [
+        "mvvm"
+      ],
+      "stack_size": 1,
+      "frequency": 334,
+      "n_salary": 115,
+      "exact_median_salary": 150000.0,
+      "legacy_n_salary": 85,
+      "legacy_median_salary": 140000.0,
+      "reference_frequency": 334,
+      "reference_n_salary": 85,
+      "reference_median": 140000.0,
+      "rank": 9,
+      "gold_hw3_median": 150000.0,
+      "gold_new_median": 150000.0
+    },
+    {
+      "skills": [
+        "ооп"
+      ],
+      "stack_size": 1,
+      "frequency": 296,
+      "n_salary": 137,
+      "exact_median_salary": 140000.0,
+      "legacy_n_salary": 118,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 296,
+      "reference_n_salary": 118,
+      "reference_median": 150000.0,
+      "rank": 10,
+      "gold_hw3_median": 140000.0,
+      "gold_new_median": 140000.0
+    },
+    {
+      "skills": [
+        "android",
+        "kotlin"
+      ],
+      "stack_size": 2,
+      "frequency": 777,
+      "n_salary": 257,
+      "exact_median_salary": 187920.0,
+      "legacy_n_salary": 204,
+      "legacy_median_salary": 180000.0,
+      "reference_frequency": 777,
+      "reference_n_salary": 204,
+      "reference_median": 180000.0,
+      "rank": 1,
+      "gold_hw3_median": 187920.0,
+      "gold_new_median": 187920.0
+    },
+    {
+      "skills": [
+        "ios",
+        "swift"
+      ],
+      "stack_size": 2,
+      "frequency": 556,
+      "n_salary": 160,
+      "exact_median_salary": 160000.0,
+      "legacy_n_salary": 144,
+      "legacy_median_salary": 160000.0,
+      "reference_frequency": 556,
+      "reference_n_salary": 144,
+      "reference_median": 160000.0,
+      "rank": 2,
+      "gold_hw3_median": 160000.0,
+      "gold_new_median": 160000.0
+    },
+    {
+      "skills": [
+        "android sdk",
+        "kotlin"
+      ],
+      "stack_size": 2,
+      "frequency": 513,
+      "n_salary": 165,
+      "exact_median_salary": 180000.0,
+      "legacy_n_salary": 118,
+      "legacy_median_salary": 155000.0,
+      "reference_frequency": 513,
+      "reference_n_salary": 118,
+      "reference_median": 155000.0,
+      "rank": 3,
+      "gold_hw3_median": 180000.0,
+      "gold_new_median": 180000.0
+    },
+    {
+      "skills": [
+        "java",
+        "kotlin"
+      ],
+      "stack_size": 2,
+      "frequency": 495,
+      "n_salary": 160,
+      "exact_median_salary": 160000.0,
+      "legacy_n_salary": 132,
+      "legacy_median_salary": 160000.0,
+      "reference_frequency": 495,
+      "reference_n_salary": 132,
+      "reference_median": 160000.0,
+      "rank": 4,
+      "gold_hw3_median": 160000.0,
+      "gold_new_median": 160000.0
+    },
+    {
+      "skills": [
+        "android",
+        "android sdk"
+      ],
+      "stack_size": 2,
+      "frequency": 458,
+      "n_salary": 165,
+      "exact_median_salary": 180000.0,
+      "legacy_n_salary": 117,
+      "legacy_median_salary": 160000.0,
+      "reference_frequency": 458,
+      "reference_n_salary": 117,
+      "reference_median": 160000.0,
+      "rank": 5,
+      "gold_hw3_median": 180000.0,
+      "gold_new_median": 180000.0
+    },
+    {
+      "skills": [
+        "android",
+        "java"
+      ],
+      "stack_size": 2,
+      "frequency": 416,
+      "n_salary": 162,
+      "exact_median_salary": 160000.0,
+      "legacy_n_salary": 132,
+      "legacy_median_salary": 170000.0,
+      "reference_frequency": 416,
+      "reference_n_salary": 132,
+      "reference_median": 170000.0,
+      "rank": 6,
+      "gold_hw3_median": 160000.0,
+      "gold_new_median": 160000.0
+    },
+    {
+      "skills": [
+        "android",
+        "git"
+      ],
+      "stack_size": 2,
+      "frequency": 370,
+      "n_salary": 178,
+      "exact_median_salary": 143950.0,
+      "legacy_n_salary": 135,
+      "legacy_median_salary": 140000.0,
+      "reference_frequency": 370,
+      "reference_n_salary": 135,
+      "reference_median": 140000.0,
+      "rank": 7,
+      "gold_hw3_median": 143950.0,
+      "gold_new_median": 143950.0
+    },
+    {
+      "skills": [
+        "android sdk",
+        "java"
+      ],
+      "stack_size": 2,
+      "frequency": 334,
+      "n_salary": 112,
+      "exact_median_salary": 150000.0,
+      "legacy_n_salary": 84,
+      "legacy_median_salary": 155000.0,
+      "reference_frequency": 334,
+      "reference_n_salary": 84,
+      "reference_median": 155000.0,
+      "rank": 8,
+      "gold_hw3_median": 150000.0,
+      "gold_new_median": 150000.0
+    },
+    {
+      "skills": [
+        "git",
+        "kotlin"
+      ],
+      "stack_size": 2,
+      "frequency": 304,
+      "n_salary": 127,
+      "exact_median_salary": 150000.0,
+      "legacy_n_salary": 95,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 304,
+      "reference_n_salary": 95,
+      "reference_median": 150000.0,
+      "rank": 9,
+      "gold_hw3_median": 150000.0,
+      "gold_new_median": 150000.0
+    },
+    {
+      "skills": [
+        "git",
+        "ios"
+      ],
+      "stack_size": 2,
+      "frequency": 283,
+      "n_salary": 152,
+      "exact_median_salary": 148950.0,
+      "legacy_n_salary": 130,
+      "legacy_median_salary": 145000.0,
+      "reference_frequency": 283,
+      "reference_n_salary": 130,
+      "reference_median": 145000.0,
+      "rank": 10,
+      "gold_hw3_median": 148950.0,
+      "gold_new_median": 148950.0
+    },
+    {
+      "skills": [
+        "android",
+        "android sdk",
+        "kotlin"
+      ],
+      "stack_size": 3,
+      "frequency": 391,
+      "n_salary": 136,
+      "exact_median_salary": 180000.0,
+      "legacy_n_salary": 95,
+      "legacy_median_salary": 160000.0,
+      "reference_frequency": 391,
+      "reference_n_salary": 95,
+      "reference_median": 160000.0,
+      "rank": 1,
+      "gold_hw3_median": 180000.0,
+      "gold_new_median": 180000.0
+    },
+    {
+      "skills": [
+        "android",
+        "java",
+        "kotlin"
+      ],
+      "stack_size": 3,
+      "frequency": 362,
+      "n_salary": 134,
+      "exact_median_salary": 170000.0,
+      "legacy_n_salary": 109,
+      "legacy_median_salary": 170000.0,
+      "reference_frequency": 362,
+      "reference_n_salary": 109,
+      "reference_median": 170000.0,
+      "rank": 2,
+      "gold_hw3_median": 170000.0,
+      "gold_new_median": 170000.0
+    },
+    {
+      "skills": [
+        "android sdk",
+        "java",
+        "kotlin"
+      ],
+      "stack_size": 3,
+      "frequency": 289,
+      "n_salary": 88,
+      "exact_median_salary": 150000.0,
+      "legacy_n_salary": 66,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 289,
+      "reference_n_salary": 66,
+      "reference_median": 150000.0,
+      "rank": 3,
+      "gold_hw3_median": 150000.0,
+      "gold_new_median": 150000.0
+    },
+    {
+      "skills": [
+        "android",
+        "android sdk",
+        "java"
+      ],
+      "stack_size": 3,
+      "frequency": 254,
+      "n_salary": 94,
+      "exact_median_salary": 165000.0,
+      "legacy_n_salary": 68,
+      "legacy_median_salary": 175000.0,
+      "reference_frequency": 254,
+      "reference_n_salary": 68,
+      "reference_median": 175000.0,
+      "rank": 4,
+      "gold_hw3_median": 165000.0,
+      "gold_new_median": 165000.0
+    },
+    {
+      "skills": [
+        "android",
+        "git",
+        "kotlin"
+      ],
+      "stack_size": 3,
+      "frequency": 231,
+      "n_salary": 98,
+      "exact_median_salary": 150000.0,
+      "legacy_n_salary": 71,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 231,
+      "reference_n_salary": 71,
+      "reference_median": 150000.0,
+      "rank": 5,
+      "gold_hw3_median": 150000.0,
+      "gold_new_median": 150000.0
+    },
+    {
+      "skills": [
+        "android sdk",
+        "git",
+        "kotlin"
+      ],
+      "stack_size": 3,
+      "frequency": 186,
+      "n_salary": 68,
+      "exact_median_salary": 180000.0,
+      "legacy_n_salary": 46,
+      "legacy_median_salary": 187500.0,
+      "reference_frequency": 186,
+      "reference_n_salary": 46,
+      "reference_median": 187500.0,
+      "rank": 6,
+      "gold_hw3_median": 180000.0,
+      "gold_new_median": 180000.0
+    },
+    {
+      "skills": [
+        "android",
+        "android sdk",
+        "git"
+      ],
+      "stack_size": 3,
+      "frequency": 180,
+      "n_salary": 71,
+      "exact_median_salary": 179220.0,
+      "legacy_n_salary": 45,
+      "legacy_median_salary": 180000.0,
+      "reference_frequency": 180,
+      "reference_n_salary": 45,
+      "reference_median": 180000.0,
+      "rank": 7,
+      "gold_hw3_median": 179220.0,
+      "gold_new_median": 179220.0
+    },
+    {
+      "skills": [
+        "git",
+        "java",
+        "kotlin"
+      ],
+      "stack_size": 3,
+      "frequency": 169,
+      "n_salary": 78,
+      "exact_median_salary": 150000.0,
+      "legacy_n_salary": 63,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 169,
+      "reference_n_salary": 63,
+      "reference_median": 150000.0,
+      "rank": 8,
+      "gold_hw3_median": 150000.0,
+      "gold_new_median": 150000.0
+    },
+    {
+      "skills": [
+        "git",
+        "ios",
+        "swift"
+      ],
+      "stack_size": 3,
+      "frequency": 160,
+      "n_salary": 76,
+      "exact_median_salary": 160000.0,
+      "legacy_n_salary": 69,
+      "legacy_median_salary": 160000.0,
+      "reference_frequency": 160,
+      "reference_n_salary": 69,
+      "reference_median": 160000.0,
+      "rank": 9,
+      "gold_hw3_median": 160000.0,
+      "gold_new_median": 160000.0
+    },
+    {
+      "skills": [
+        "android",
+        "kotlin",
+        "mvvm"
+      ],
+      "stack_size": 3,
+      "frequency": 159,
+      "n_salary": 55,
+      "exact_median_salary": 150000.0,
+      "legacy_n_salary": 39,
+      "legacy_median_salary": 150000.0,
+      "reference_frequency": 159,
+      "reference_n_salary": 39,
+      "reference_median": 150000.0,
+      "rank": 10,
+      "gold_hw3_median": 150000.0,
+      "gold_new_median": 150000.0
+    }
+  ],
+  "explanation": [
+    "Exact HW3 semantics reproduced in Spark: RUB/RUR, gross=false only, positive finite endpoints, no median threshold; all groups must match.",
+    "HW6 net salary additionally includes gross=true multiplied by 0.87; invalid bounds and out-of-range salary are null.",
+    "Original HW3 published medians even for n<30. The tagged HW6 baseline follows the assignment's n>=30 rule, then n>=10."
+  ]
+}

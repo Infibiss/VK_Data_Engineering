@@ -1,0 +1,56 @@
+{
+  "warehouse": "/Users/infibiss/Desktop/VK/HW6/.runtime/restore-check/warehouse",
+  "catalog": "/Users/infibiss/Desktop/VK/HW6/.runtime/restore-check/catalog.db",
+  "tables": {
+    "silver.vacancies": {
+      "version": 1,
+      "snapshots": [
+        {
+          "snapshot_id": 430669423281051838,
+          "rows": 3640
+        }
+      ],
+      "refs": {
+        "main": {
+          "snapshot-id": 430669423281051838,
+          "type": "branch"
+        }
+      },
+      "tags": {},
+      "partition_count": 10
+    },
+    "gold.skill_stacks": {
+      "version": 3,
+      "snapshots": [
+        {
+          "snapshot_id": 4249545529089216401,
+          "rows": 71542,
+          "non_null_medians": 143
+        },
+        {
+          "snapshot_id": 5258422375659218057,
+          "rows": 71542,
+          "non_null_medians": 797
+        }
+      ],
+      "refs": {
+        "hw3": {
+          "snapshot-id": 4249545529089216401,
+          "type": "tag"
+        },
+        "main": {
+          "snapshot-id": 5258422375659218057,
+          "type": "branch"
+        }
+      },
+      "tags": {
+        "hw3": {
+          "snapshot_id": 4249545529089216401,
+          "rows": 71542
+        }
+      },
+      "partition_count": 1,
+      "changed_medians_since_hw3": 654
+    }
+  }
+}

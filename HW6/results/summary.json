@@ -1,0 +1,73 @@
+{
+  "variant": 9,
+  "student": "Муртазалиев Матвей Асланович",
+  "started_at": "2026-12-07 14:42:58.383449+00:00",
+  "finished_at": "2026-12-07 14:43:34.816800+00:00",
+  "as_of_date": "2026-12-07",
+  "source": "/Users/infibiss/Desktop/VK/HW3/it_vacancies_2024.csv",
+  "source_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+  "bronze_rows": 229388,
+  "silver": {
+    "missing_required": 0,
+    "invalid_or_future_date": 0,
+    "invalid_salary_number": 0,
+    "reversed_salary_bounds": 0,
+    "salary_outside_range": 3,
+    "invalid_normalized_skills": 0,
+    "unknown_gross": 0,
+    "non_ruble_salary": 124,
+    "duplicate_identity_groups": 0,
+    "selected_rows": 3640,
+    "with_skills": 2709,
+    "legacy_salary_rows": 977,
+    "net_salary_rows": 1225,
+    "gross_converted_rows": 251
+  },
+  "hw3_verification": [
+    {
+      "stack_size": 1,
+      "groups": 980,
+      "legacy_differences": 0,
+      "occurrences": 14760,
+      "net_salary_count_changed_groups": 200,
+      "net_median_changed_groups": 170,
+      "old_threshold_suppressed_groups": 513
+    },
+    {
+      "stack_size": 2,
+      "groups": 11714,
+      "legacy_differences": 0,
+      "occurrences": 46585,
+      "net_salary_count_changed_groups": 1776,
+      "net_median_changed_groups": 1587,
+      "old_threshold_suppressed_groups": 5954
+    },
+    {
+      "stack_size": 3,
+      "groups": 58848,
+      "legacy_differences": 0,
+      "occurrences": 123896,
+      "net_salary_count_changed_groups": 8022,
+      "net_median_changed_groups": 7643,
+      "old_threshold_suppressed_groups": 29495
+    }
+  ],
+  "versions": {
+    "groups": 71542,
+    "newly_visible_medians": 654,
+    "old_visible_medians": 143,
+    "new_visible_medians": 797,
+    "changed_existing_medians": 0
+  },
+  "gold_snapshot_count": 2,
+  "warehouse": "/Users/infibiss/Desktop/VK/HW6/.runtime/warehouse",
+  "sqlite_catalog": "/Users/infibiss/Desktop/VK/HW6/.runtime/catalog.db",
+  "registered_tables": [
+    "bronze.vacancies",
+    "silver.vacancies",
+    "gold.skill_stacks"
+  ],
+  "spark_version": "3.5.3",
+  "iceberg_runtime": "1.7.2",
+  "complication": "Direct Spark SQL Iceberg reads/writes, partition transform, tag and time travel"
+}

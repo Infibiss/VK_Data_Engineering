@@ -1,0 +1,11 @@
+stack_size,skills,frequency,n_salary,median_salary,minimum_salary_observations
+2,"[""android"", ""kotlin""]",777,257,187920.0,30
+2,"[""ios"", ""swift""]",556,160,160000.0,30
+2,"[""android sdk"", ""kotlin""]",513,165,180000.0,30
+2,"[""java"", ""kotlin""]",495,160,160000.0,30
+2,"[""android"", ""android sdk""]",458,165,180000.0,30
+2,"[""android"", ""java""]",416,162,160000.0,30
+2,"[""android"", ""git""]",370,178,143950.0,30
+2,"[""android sdk"", ""java""]",334,112,150000.0,30
+2,"[""git"", ""kotlin""]",304,127,150000.0,30
+2,"[""git"", ""ios""]",283,152,148950.0,30
