@@ -1,0 +1,6 @@
+confluent-kafka==2.12.2
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+SQLAlchemy==2.1.10
+pyarrow==26.0.1
+nltk==3.9.2
+fastavro==1.12.1

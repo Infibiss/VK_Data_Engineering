@@ -1,0 +1,260 @@
+{
+  "model": "regex-ru-en-v1",
+  "python": "/Users/infibiss/Desktop/VK/HW7/.venv/bin/python",
+  "nltk_version": "3.9.2",
+  "transport": "actual HTTP on 127.0.0.1:18771",
+  "configured_delay_seconds": 1.0,
+  "health": {
+    "status": 200,
+    "elapsed_seconds": 0.0019,
+    "passed": true
+  },
+  "cases": [
+    {
+      "case": "title_priority_html",
+      "status": 200,
+      "expected": {
+        "grade": "junior",
+        "work_format": "удалённо"
+      },
+      "actual": {
+        "grade": "junior",
+        "work_format": "удалённо",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0096,
+      "passed": true
+    },
+    {
+      "case": "junior_alias",
+      "status": 200,
+      "expected": {
+        "grade": "junior",
+        "work_format": "офис"
+      },
+      "actual": {
+        "grade": "junior",
+        "work_format": "офис",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0123,
+      "passed": true
+    },
+    {
+      "case": "middle_morphology",
+      "status": 200,
+      "expected": {
+        "grade": "middle",
+        "work_format": "гибрид"
+      },
+      "actual": {
+        "grade": "middle",
+        "work_format": "гибрид",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0126,
+      "passed": true
+    },
+    {
+      "case": "senior_morphology",
+      "status": 200,
+      "expected": {
+        "grade": "senior",
+        "work_format": "офис"
+      },
+      "actual": {
+        "grade": "senior",
+        "work_format": "офис",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0118,
+      "passed": true
+    },
+    {
+      "case": "lead_morphology",
+      "status": 200,
+      "expected": {
+        "grade": "lead",
+        "work_format": "офис"
+      },
+      "actual": {
+        "grade": "lead",
+        "work_format": "офис",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0114,
+      "passed": true
+    },
+    {
+      "case": "lead_alias",
+      "status": 200,
+      "expected": {
+        "grade": "lead",
+        "work_format": "гибрид"
+      },
+      "actual": {
+        "grade": "lead",
+        "work_format": "гибрид",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0111,
+      "passed": true
+    },
+    {
+      "case": "management_phrase",
+      "status": 200,
+      "expected": {
+        "grade": "lead",
+        "work_format": "офис"
+      },
+      "actual": {
+        "grade": "lead",
+        "work_format": "офис",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0067,
+      "passed": true
+    },
+    {
+      "case": "description_grade",
+      "status": 200,
+      "expected": {
+        "grade": "junior",
+        "work_format": "удалённо"
+      },
+      "actual": {
+        "grade": "junior",
+        "work_format": "удалённо",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0099,
+      "passed": true
+    },
+    {
+      "case": "english_middle",
+      "status": 200,
+      "expected": {
+        "grade": "middle",
+        "work_format": "удалённо"
+      },
+      "actual": {
+        "grade": "middle",
+        "work_format": "удалённо",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0057,
+      "passed": true
+    },
+    {
+      "case": "russian_senior",
+      "status": 200,
+      "expected": {
+        "grade": "senior",
+        "work_format": "не указано"
+      },
+      "actual": {
+        "grade": "senior",
+        "work_format": "не указано",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0083,
+      "passed": true
+    },
+    {
+      "case": "unknown",
+      "status": 200,
+      "expected": {
+        "grade": "unknown",
+        "work_format": "не указано"
+      },
+      "actual": {
+        "grade": "unknown",
+        "work_format": "не указано",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0076,
+      "passed": true
+    },
+    {
+      "case": "english_senior",
+      "status": 200,
+      "expected": {
+        "grade": "senior",
+        "work_format": "удалённо"
+      },
+      "actual": {
+        "grade": "senior",
+        "work_format": "удалённо",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0052,
+      "passed": true
+    },
+    {
+      "case": "russian_jun",
+      "status": 200,
+      "expected": {
+        "grade": "junior",
+        "work_format": "не указано"
+      },
+      "actual": {
+        "grade": "junior",
+        "work_format": "не указано",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0026,
+      "passed": true
+    },
+    {
+      "case": "russian_mid",
+      "status": 200,
+      "expected": {
+        "grade": "middle",
+        "work_format": "офис"
+      },
+      "actual": {
+        "grade": "middle",
+        "work_format": "офис",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0074,
+      "passed": true
+    },
+    {
+      "case": "no_negated_hybrid",
+      "status": 200,
+      "expected": {
+        "grade": "lead",
+        "work_format": "удалённо"
+      },
+      "actual": {
+        "grade": "lead",
+        "work_format": "удалённо",
+        "model": "regex-ru-en-v1"
+      },
+      "elapsed_seconds": 1.0068,
+      "passed": true
+    }
+  ],
+  "invalid_requests": [
+    {
+      "case": "missing_fields",
+      "status": 400,
+      "passed": true,
+      "elapsed_seconds": 0.0006
+    },
+    {
+      "case": "bad_vacancy_id",
+      "status": 400,
+      "passed": true,
+      "elapsed_seconds": 0.0003
+    },
+    {
+      "case": "malformed_json",
+      "status": 400,
+      "passed": true,
+      "elapsed_seconds": 0.0004
+    }
+  ],
+  "all_passed": true
+}

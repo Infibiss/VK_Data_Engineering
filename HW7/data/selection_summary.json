@@ -1,0 +1,21 @@
+{
+  "source_table": "silver.vacancies",
+  "source_snapshot_id": 430669423281051838,
+  "catalog_name": "hw6",
+  "catalog_db": "/Users/infibiss/Desktop/VK/HW6/.runtime/catalog.db",
+  "source_rows": 3640,
+  "distinct_descriptions": 2780,
+  "selected_rows": 150,
+  "sorting": [
+    "publication_date DESC NULLS LAST",
+    "vacancy_id_number DESC"
+  ],
+  "deduplication": "exact description equality; keep first after sorting",
+  "first_vacancy_id": 107158870,
+  "last_vacancy_id": 107136372,
+  "first_publication_date": "2024-09-14",
+  "last_publication_date": "2024-09-11",
+  "batch_sha256": "f9f1920bd6525e101c378c3aaabdc014987db5c3c572a5ba494c61ad9098622d",
+  "answers_table": "hw7.answers",
+  "answers_metadata_location": "file:///Users/infibiss/Desktop/VK/HW6/.runtime/warehouse/hw7/answers/metadata/00000-39025f9d-34f7-4533-97b8-7d7ab69cb255.metadata.json"
+}

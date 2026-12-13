@@ -1,0 +1,286 @@
+{
+  "sent": 150,
+  "processed": 150,
+  "model": "regex-ru-en-v1",
+  "backend_delay_seconds": 1,
+  "elapsed_seconds_including_pause": 280.15437279100297,
+  "forced_pause_seconds": 121.35509537499456,
+  "sum_processing_seconds": 155.44319999999996,
+  "processing_vacancies_per_minute": 57.898962450592904,
+  "overall_vacancies_per_minute": 32.125145541504935,
+  "active_wall_vacancies_per_minute": 56.67532086070259,
+  "stop": {
+    "pid": 58988,
+    "signal": "SIGKILL",
+    "returncode": -9,
+    "iceberg_rows": 75,
+    "committed_offset": 75,
+    "group_lag": 75
+  },
+  "restart_assignment": {
+    "at": "2026-12-13T00:14:24.790+00:00",
+    "event": "decision_assigned",
+    "group": "hw7-decision",
+    "topic": "vacancies",
+    "partition": 0,
+    "committed_offset": 75,
+    "resume_offset": 75,
+    "low_watermark": 0,
+    "high_watermark": 150
+  },
+  "restart_first_message": {
+    "at": "2026-12-13T00:14:24.795+00:00",
+    "event": "decision_processing",
+    "vacancy_id": 99856747,
+    "input_offset": 75,
+    "group": "hw7-decision"
+  },
+  "final_group_lag": 0,
+  "samples": [
+    {
+      "elapsed_seconds": 2.396,
+      "vacancies_high": 150,
+      "decision_committed_offset": 1,
+      "consumer_group_lag": 149,
+      "iceberg_rows": 0,
+      "end_to_end_lag": 150
+    },
+    {
+      "elapsed_seconds": 12.498,
+      "vacancies_high": 150,
+      "decision_committed_offset": 10,
+      "consumer_group_lag": 140,
+      "iceberg_rows": 10,
+      "end_to_end_lag": 140
+    },
+    {
+      "elapsed_seconds": 22.561,
+      "vacancies_high": 150,
+      "decision_committed_offset": 20,
+      "consumer_group_lag": 130,
+      "iceberg_rows": 20,
+      "end_to_end_lag": 130
+    },
+    {
+      "elapsed_seconds": 32.627,
+      "vacancies_high": 150,
+      "decision_committed_offset": 30,
+      "consumer_group_lag": 120,
+      "iceberg_rows": 30,
+      "end_to_end_lag": 120
+    },
+    {
+      "elapsed_seconds": 42.682,
+      "vacancies_high": 150,
+      "decision_committed_offset": 40,
+      "consumer_group_lag": 110,
+      "iceberg_rows": 35,
+      "end_to_end_lag": 115
+    },
+    {
+      "elapsed_seconds": 52.728,
+      "vacancies_high": 150,
+      "decision_committed_offset": 49,
+      "consumer_group_lag": 101,
+      "iceberg_rows": 45,
+      "end_to_end_lag": 105
+    },
+    {
+      "elapsed_seconds": 62.774,
+      "vacancies_high": 150,
+      "decision_committed_offset": 59,
+      "consumer_group_lag": 91,
+      "iceberg_rows": 55,
+      "end_to_end_lag": 95
+    },
+    {
+      "elapsed_seconds": 72.829,
+      "vacancies_high": 150,
+      "decision_committed_offset": 69,
+      "consumer_group_lag": 81,
+      "iceberg_rows": 65,
+      "end_to_end_lag": 85
+    },
+    {
+      "elapsed_seconds": 82.919,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 93.007,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 103.091,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 113.095,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 123.193,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 133.287,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 143.342,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 153.344,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 163.406,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 173.48,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 183.549,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 193.626,
+      "vacancies_high": 150,
+      "decision_committed_offset": 75,
+      "consumer_group_lag": 75,
+      "iceberg_rows": 75,
+      "end_to_end_lag": 75
+    },
+    {
+      "elapsed_seconds": 203.716,
+      "vacancies_high": 150,
+      "decision_committed_offset": 77,
+      "consumer_group_lag": 73,
+      "iceberg_rows": 76,
+      "end_to_end_lag": 74
+    },
+    {
+      "elapsed_seconds": 213.777,
+      "vacancies_high": 150,
+      "decision_committed_offset": 87,
+      "consumer_group_lag": 63,
+      "iceberg_rows": 86,
+      "end_to_end_lag": 64
+    },
+    {
+      "elapsed_seconds": 223.848,
+      "vacancies_high": 150,
+      "decision_committed_offset": 97,
+      "consumer_group_lag": 53,
+      "iceberg_rows": 96,
+      "end_to_end_lag": 54
+    },
+    {
+      "elapsed_seconds": 233.892,
+      "vacancies_high": 150,
+      "decision_committed_offset": 107,
+      "consumer_group_lag": 43,
+      "iceberg_rows": 106,
+      "end_to_end_lag": 44
+    },
+    {
+      "elapsed_seconds": 243.943,
+      "vacancies_high": 150,
+      "decision_committed_offset": 116,
+      "consumer_group_lag": 34,
+      "iceberg_rows": 116,
+      "end_to_end_lag": 34
+    },
+    {
+      "elapsed_seconds": 254.041,
+      "vacancies_high": 150,
+      "decision_committed_offset": 126,
+      "consumer_group_lag": 24,
+      "iceberg_rows": 126,
+      "end_to_end_lag": 24
+    },
+    {
+      "elapsed_seconds": 264.064,
+      "vacancies_high": 150,
+      "decision_committed_offset": 136,
+      "consumer_group_lag": 14,
+      "iceberg_rows": 136,
+      "end_to_end_lag": 14
+    },
+    {
+      "elapsed_seconds": 274.131,
+      "vacancies_high": 150,
+      "decision_committed_offset": 145,
+      "consumer_group_lag": 5,
+      "iceberg_rows": 141,
+      "end_to_end_lag": 9
+    }
+  ],
+  "verification": {
+    "expected": 150,
+    "iceberg_rows": 150,
+    "distinct_ids": 150,
+    "missing_ids": [],
+    "unexpected_ids": [],
+    "duplicate_rows": 0,
+    "committed_kafka_answers": 150,
+    "kafka_iceberg_equal": true,
+    "columns": [
+      "vacancy_id",
+      "grade",
+      "work_format",
+      "model",
+      "answered_at"
+    ],
+    "table": "hw7.answers",
+    "catalog_name": "hw6",
+    "metadata_location": "file:///Users/infibiss/Desktop/VK/HW6/.runtime/warehouse/hw7/answers/metadata/00031-8a75266b-1256-4743-a70f-65ab376a74fb.metadata.json",
+    "snapshots": 31
+  }
+}

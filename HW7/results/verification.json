@@ -1,0 +1,21 @@
+{
+  "expected": 150,
+  "iceberg_rows": 150,
+  "distinct_ids": 150,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "duplicate_rows": 0,
+  "committed_kafka_answers": 150,
+  "kafka_iceberg_equal": true,
+  "columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ],
+  "table": "hw7.answers",
+  "catalog_name": "hw6",
+  "metadata_location": "file:///Users/infibiss/Desktop/VK/HW6/.runtime/warehouse/hw7/answers/metadata/00031-8a75266b-1256-4743-a70f-65ab376a74fb.metadata.json",
+  "snapshots": 31
+}

@@ -1,0 +1,4 @@
+$ kafka-consumer-groups --describe --group hw7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                HOST            CLIENT-ID
+hw7-decision    vacancies       0          85              150             65              hw7-decision-consumer-e77ba348-44be-4edd-bd84-0e898611adec /172.23.0.1     hw7-decision-consumer

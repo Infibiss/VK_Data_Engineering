@@ -1,0 +1,152 @@
+{"at": "2026-12-13T00:11:04.110+00:00", "event": "backend_started", "host": "127.0.0.1", "port": 18770, "model": "regex-ru-en-v1", "delay_seconds": 1.0}
+{"at": "2026-12-13T00:11:06.442+00:00", "event": "backend_decided", "vacancy_id": 107158870, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0092}
+{"at": "2026-12-13T00:11:07.518+00:00", "event": "backend_decided", "vacancy_id": 107158728, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.015}
+{"at": "2026-12-13T00:11:08.542+00:00", "event": "backend_decided", "vacancy_id": 107151594, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0111}
+{"at": "2026-12-13T00:11:09.568+00:00", "event": "backend_decided", "vacancy_id": 107134790, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.006}
+{"at": "2026-12-13T00:11:10.610+00:00", "event": "backend_decided", "vacancy_id": 107130952, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0144}
+{"at": "2026-12-13T00:11:11.654+00:00", "event": "backend_decided", "vacancy_id": 107118380, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0214}
+{"at": "2026-12-13T00:11:12.692+00:00", "event": "backend_decided", "vacancy_id": 107118309, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0124}
+{"at": "2026-12-13T00:11:13.729+00:00", "event": "backend_decided", "vacancy_id": 106852191, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0106}
+{"at": "2026-12-13T00:11:14.769+00:00", "event": "backend_decided", "vacancy_id": 106845464, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0204}
+{"at": "2026-12-13T00:11:15.813+00:00", "event": "backend_decided", "vacancy_id": 106842718, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "офис", "duration_seconds": 1.0249}
+{"at": "2026-12-13T00:11:16.842+00:00", "event": "backend_decided", "vacancy_id": 106835242, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0134}
+{"at": "2026-12-13T00:11:17.884+00:00", "event": "backend_decided", "vacancy_id": 106824031, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0221}
+{"at": "2026-12-13T00:11:18.926+00:00", "event": "backend_decided", "vacancy_id": 106667997, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0204}
+{"at": "2026-12-13T00:11:19.949+00:00", "event": "backend_decided", "vacancy_id": 106662992, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0095}
+{"at": "2026-12-13T00:11:20.987+00:00", "event": "backend_decided", "vacancy_id": 106657858, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0159}
+{"at": "2026-12-13T00:11:22.022+00:00", "event": "backend_decided", "vacancy_id": 106648347, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.013}
+{"at": "2026-12-13T00:11:23.062+00:00", "event": "backend_decided", "vacancy_id": 106634984, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0208}
+{"at": "2026-12-13T00:11:24.101+00:00", "event": "backend_decided", "vacancy_id": 106633017, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0207}
+{"at": "2026-12-13T00:11:25.144+00:00", "event": "backend_decided", "vacancy_id": 106581529, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "не указано", "duration_seconds": 1.0226}
+{"at": "2026-12-13T00:11:26.167+00:00", "event": "backend_decided", "vacancy_id": 106566030, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0104}
+{"at": "2026-12-13T00:11:27.194+00:00", "event": "backend_decided", "vacancy_id": 106563919, "model": "regex-ru-en-v1", "grade": "junior", "work_format": "гибрид", "duration_seconds": 1.0136}
+{"at": "2026-12-13T00:11:28.245+00:00", "event": "backend_decided", "vacancy_id": 106560597, "model": "regex-ru-en-v1", "grade": "junior", "work_format": "удалённо", "duration_seconds": 1.0305}
+{"at": "2026-12-13T00:11:29.280+00:00", "event": "backend_decided", "vacancy_id": 106542299, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0112}
+{"at": "2026-12-13T00:11:30.309+00:00", "event": "backend_decided", "vacancy_id": 106405308, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0071}
+{"at": "2026-12-13T00:11:31.359+00:00", "event": "backend_decided", "vacancy_id": 106366828, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "удалённо", "duration_seconds": 1.0265}
+{"at": "2026-12-13T00:11:32.384+00:00", "event": "backend_decided", "vacancy_id": 106126383, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0055}
+{"at": "2026-12-13T00:11:33.422+00:00", "event": "backend_decided", "vacancy_id": 106125995, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "не указано", "duration_seconds": 1.0164}
+{"at": "2026-12-13T00:11:34.458+00:00", "event": "backend_decided", "vacancy_id": 106123135, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.02}
+{"at": "2026-12-13T00:11:35.499+00:00", "event": "backend_decided", "vacancy_id": 106096324, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.022}
+{"at": "2026-12-13T00:11:36.533+00:00", "event": "backend_decided", "vacancy_id": 105874654, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0107}
+{"at": "2026-12-13T00:11:37.561+00:00", "event": "backend_decided", "vacancy_id": 105732249, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0106}
+{"at": "2026-12-13T00:11:38.579+00:00", "event": "backend_decided", "vacancy_id": 104229475, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "гибрид", "duration_seconds": 1.0068}
+{"at": "2026-12-13T00:11:39.609+00:00", "event": "backend_decided", "vacancy_id": 103993768, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0106}
+{"at": "2026-12-13T00:11:40.645+00:00", "event": "backend_decided", "vacancy_id": 103993737, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0096}
+{"at": "2026-12-13T00:11:41.670+00:00", "event": "backend_decided", "vacancy_id": 103886970, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "удалённо", "duration_seconds": 1.008}
+{"at": "2026-12-13T00:11:42.707+00:00", "event": "backend_decided", "vacancy_id": 102681758, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0187}
+{"at": "2026-12-13T00:11:43.743+00:00", "event": "backend_decided", "vacancy_id": 100365415, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.009}
+{"at": "2026-12-13T00:11:44.779+00:00", "event": "backend_decided", "vacancy_id": 98955171, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "не указано", "duration_seconds": 1.0151}
+{"at": "2026-12-13T00:11:45.820+00:00", "event": "backend_decided", "vacancy_id": 98932031, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0126}
+{"at": "2026-12-13T00:11:46.849+00:00", "event": "backend_decided", "vacancy_id": 107271053, "model": "regex-ru-en-v1", "grade": "junior", "work_format": "гибрид", "duration_seconds": 1.0121}
+{"at": "2026-12-13T00:11:47.888+00:00", "event": "backend_decided", "vacancy_id": 107268131, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0186}
+{"at": "2026-12-13T00:11:48.930+00:00", "event": "backend_decided", "vacancy_id": 107268118, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0211}
+{"at": "2026-12-13T00:11:49.958+00:00", "event": "backend_decided", "vacancy_id": 107267619, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0119}
+{"at": "2026-12-13T00:11:50.996+00:00", "event": "backend_decided", "vacancy_id": 107254687, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0141}
+{"at": "2026-12-13T00:11:52.046+00:00", "event": "backend_decided", "vacancy_id": 107251066, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0279}
+{"at": "2026-12-13T00:11:53.085+00:00", "event": "backend_decided", "vacancy_id": 107247459, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0143}
+{"at": "2026-12-13T00:11:54.121+00:00", "event": "backend_decided", "vacancy_id": 107247387, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0139}
+{"at": "2026-12-13T00:11:55.162+00:00", "event": "backend_decided", "vacancy_id": 107246562, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "офис", "duration_seconds": 1.0212}
+{"at": "2026-12-13T00:11:56.188+00:00", "event": "backend_decided", "vacancy_id": 107245095, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "офис", "duration_seconds": 1.0141}
+{"at": "2026-12-13T00:11:57.222+00:00", "event": "backend_decided", "vacancy_id": 107237840, "model": "regex-ru-en-v1", "grade": "junior", "work_format": "не указано", "duration_seconds": 1.0147}
+{"at": "2026-12-13T00:11:58.257+00:00", "event": "backend_decided", "vacancy_id": 107237645, "model": "regex-ru-en-v1", "grade": "junior", "work_format": "не указано", "duration_seconds": 1.0166}
+{"at": "2026-12-13T00:11:59.296+00:00", "event": "backend_decided", "vacancy_id": 107234097, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "офис", "duration_seconds": 1.0172}
+{"at": "2026-12-13T00:12:00.332+00:00", "event": "backend_decided", "vacancy_id": 107099595, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "офис", "duration_seconds": 1.0162}
+{"at": "2026-12-13T00:12:01.368+00:00", "event": "backend_decided", "vacancy_id": 107094814, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0184}
+{"at": "2026-12-13T00:12:02.385+00:00", "event": "backend_decided", "vacancy_id": 107057841, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "не указано", "duration_seconds": 1.006}
+{"at": "2026-12-13T00:12:03.409+00:00", "event": "backend_decided", "vacancy_id": 106934688, "model": "regex-ru-en-v1", "grade": "junior", "work_format": "удалённо", "duration_seconds": 1.0137}
+{"at": "2026-12-13T00:12:04.442+00:00", "event": "backend_decided", "vacancy_id": 106835007, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0197}
+{"at": "2026-12-13T00:12:05.493+00:00", "event": "backend_decided", "vacancy_id": 106784433, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0297}
+{"at": "2026-12-13T00:12:06.540+00:00", "event": "backend_decided", "vacancy_id": 106784304, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0238}
+{"at": "2026-12-13T00:12:07.571+00:00", "event": "backend_decided", "vacancy_id": 106784240, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "не указано", "duration_seconds": 1.016}
+{"at": "2026-12-13T00:12:08.606+00:00", "event": "backend_decided", "vacancy_id": 106781950, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0204}
+{"at": "2026-12-13T00:12:09.657+00:00", "event": "backend_decided", "vacancy_id": 106776927, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.035}
+{"at": "2026-12-13T00:12:10.712+00:00", "event": "backend_decided", "vacancy_id": 106774102, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0341}
+{"at": "2026-12-13T00:12:11.754+00:00", "event": "backend_decided", "vacancy_id": 106516820, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0145}
+{"at": "2026-12-13T00:12:12.788+00:00", "event": "backend_decided", "vacancy_id": 106458620, "model": "regex-ru-en-v1", "grade": "junior", "work_format": "офис", "duration_seconds": 1.012}
+{"at": "2026-12-13T00:12:13.814+00:00", "event": "backend_decided", "vacancy_id": 106301854, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "не указано", "duration_seconds": 1.0106}
+{"at": "2026-12-13T00:12:14.845+00:00", "event": "backend_decided", "vacancy_id": 106256807, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0142}
+{"at": "2026-12-13T00:12:15.881+00:00", "event": "backend_decided", "vacancy_id": 106032413, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0186}
+{"at": "2026-12-13T00:12:16.918+00:00", "event": "backend_decided", "vacancy_id": 105874180, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0172}
+{"at": "2026-12-13T00:12:17.944+00:00", "event": "backend_decided", "vacancy_id": 105845810, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0122}
+{"at": "2026-12-13T00:12:18.978+00:00", "event": "backend_decided", "vacancy_id": 102736939, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "не указано", "duration_seconds": 1.0164}
+{"at": "2026-12-13T00:12:20.007+00:00", "event": "backend_decided", "vacancy_id": 102736744, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "не указано", "duration_seconds": 1.0126}
+{"at": "2026-12-13T00:12:21.035+00:00", "event": "backend_decided", "vacancy_id": 101020118, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0085}
+{"at": "2026-12-13T00:12:22.065+00:00", "event": "backend_decided", "vacancy_id": 101019344, "model": "regex-ru-en-v1", "grade": "junior", "work_format": "удалённо", "duration_seconds": 1.0116}
+{"at": "2026-12-13T00:12:23.099+00:00", "event": "backend_decided", "vacancy_id": 99856776, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0212}
+{"at": "2026-12-13T00:12:24.149+00:00", "event": "backend_decided", "vacancy_id": 99856747, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0266}
+{"at": "2026-12-13T00:14:25.821+00:00", "event": "backend_decided", "vacancy_id": 99856747, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.017}
+{"at": "2026-12-13T00:14:26.873+00:00", "event": "backend_decided", "vacancy_id": 93315537, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.021}
+{"at": "2026-12-13T00:14:27.914+00:00", "event": "backend_decided", "vacancy_id": 93315534, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0153}
+{"at": "2026-12-13T00:14:28.946+00:00", "event": "backend_decided", "vacancy_id": 93095534, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.019}
+{"at": "2026-12-13T00:14:29.985+00:00", "event": "backend_decided", "vacancy_id": 88775223, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.019}
+{"at": "2026-12-13T00:14:31.024+00:00", "event": "backend_decided", "vacancy_id": 88775220, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0225}
+{"at": "2026-12-13T00:14:32.050+00:00", "event": "backend_decided", "vacancy_id": 87943193, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0114}
+{"at": "2026-12-13T00:14:33.099+00:00", "event": "backend_decided", "vacancy_id": 107219067, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0267}
+{"at": "2026-12-13T00:14:34.132+00:00", "event": "backend_decided", "vacancy_id": 107217739, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0122}
+{"at": "2026-12-13T00:14:35.176+00:00", "event": "backend_decided", "vacancy_id": 107217029, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0247}
+{"at": "2026-12-13T00:14:36.205+00:00", "event": "backend_decided", "vacancy_id": 107213463, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "не указано", "duration_seconds": 1.009}
+{"at": "2026-12-13T00:14:37.250+00:00", "event": "backend_decided", "vacancy_id": 107213156, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0288}
+{"at": "2026-12-13T00:14:38.273+00:00", "event": "backend_decided", "vacancy_id": 107211223, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0093}
+{"at": "2026-12-13T00:14:39.306+00:00", "event": "backend_decided", "vacancy_id": 107211044, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.012}
+{"at": "2026-12-13T00:14:40.339+00:00", "event": "backend_decided", "vacancy_id": 107207578, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "гибрид", "duration_seconds": 1.0097}
+{"at": "2026-12-13T00:14:41.385+00:00", "event": "backend_decided", "vacancy_id": 107207033, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0281}
+{"at": "2026-12-13T00:14:42.422+00:00", "event": "backend_decided", "vacancy_id": 107205893, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0172}
+{"at": "2026-12-13T00:14:43.454+00:00", "event": "backend_decided", "vacancy_id": 107199542, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0134}
+{"at": "2026-12-13T00:14:44.489+00:00", "event": "backend_decided", "vacancy_id": 107196858, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0136}
+{"at": "2026-12-13T00:14:45.522+00:00", "event": "backend_decided", "vacancy_id": 107195440, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "гибрид", "duration_seconds": 1.0185}
+{"at": "2026-12-13T00:14:46.548+00:00", "event": "backend_decided", "vacancy_id": 107195286, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0083}
+{"at": "2026-12-13T00:14:47.584+00:00", "event": "backend_decided", "vacancy_id": 107188717, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0138}
+{"at": "2026-12-13T00:14:48.628+00:00", "event": "backend_decided", "vacancy_id": 107187506, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0228}
+{"at": "2026-12-13T00:14:49.653+00:00", "event": "backend_decided", "vacancy_id": 107186217, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0076}
+{"at": "2026-12-13T00:14:50.689+00:00", "event": "backend_decided", "vacancy_id": 107178430, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0176}
+{"at": "2026-12-13T00:14:51.730+00:00", "event": "backend_decided", "vacancy_id": 107172385, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "гибрид", "duration_seconds": 1.0189}
+{"at": "2026-12-13T00:14:52.766+00:00", "event": "backend_decided", "vacancy_id": 107164531, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "не указано", "duration_seconds": 1.0103}
+{"at": "2026-12-13T00:14:53.798+00:00", "event": "backend_decided", "vacancy_id": 107012610, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0126}
+{"at": "2026-12-13T00:14:54.847+00:00", "event": "backend_decided", "vacancy_id": 106994021, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0293}
+{"at": "2026-12-13T00:14:55.869+00:00", "event": "backend_decided", "vacancy_id": 106981880, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0115}
+{"at": "2026-12-13T00:14:56.898+00:00", "event": "backend_decided", "vacancy_id": 106971824, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0125}
+{"at": "2026-12-13T00:14:57.938+00:00", "event": "backend_decided", "vacancy_id": 106925172, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0209}
+{"at": "2026-12-13T00:14:58.973+00:00", "event": "backend_decided", "vacancy_id": 106917544, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0156}
+{"at": "2026-12-13T00:14:59.999+00:00", "event": "backend_decided", "vacancy_id": 106916309, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0089}
+{"at": "2026-12-13T00:15:01.066+00:00", "event": "backend_decided", "vacancy_id": 106906819, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "офис", "duration_seconds": 1.0488}
+{"at": "2026-12-13T00:15:02.091+00:00", "event": "backend_decided", "vacancy_id": 106905938, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0153}
+{"at": "2026-12-13T00:15:03.124+00:00", "event": "backend_decided", "vacancy_id": 106899382, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0208}
+{"at": "2026-12-13T00:15:04.156+00:00", "event": "backend_decided", "vacancy_id": 106898439, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "не указано", "duration_seconds": 1.0151}
+{"at": "2026-12-13T00:15:05.183+00:00", "event": "backend_decided", "vacancy_id": 106878924, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "офис", "duration_seconds": 1.0095}
+{"at": "2026-12-13T00:15:06.221+00:00", "event": "backend_decided", "vacancy_id": 106737605, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0203}
+{"at": "2026-12-13T00:15:07.275+00:00", "event": "backend_decided", "vacancy_id": 106727870, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0289}
+{"at": "2026-12-13T00:15:08.313+00:00", "event": "backend_decided", "vacancy_id": 106703929, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0232}
+{"at": "2026-12-13T00:15:09.348+00:00", "event": "backend_decided", "vacancy_id": 106586762, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0146}
+{"at": "2026-12-13T00:15:10.384+00:00", "event": "backend_decided", "vacancy_id": 106585216, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "не указано", "duration_seconds": 1.019}
+{"at": "2026-12-13T00:15:11.421+00:00", "event": "backend_decided", "vacancy_id": 106448475, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0173}
+{"at": "2026-12-13T00:15:12.466+00:00", "event": "backend_decided", "vacancy_id": 106442272, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0239}
+{"at": "2026-12-13T00:15:13.507+00:00", "event": "backend_decided", "vacancy_id": 106440610, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0144}
+{"at": "2026-12-13T00:15:14.535+00:00", "event": "backend_decided", "vacancy_id": 106431146, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "не указано", "duration_seconds": 1.0091}
+{"at": "2026-12-13T00:15:15.560+00:00", "event": "backend_decided", "vacancy_id": 106341721, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0106}
+{"at": "2026-12-13T00:15:16.604+00:00", "event": "backend_decided", "vacancy_id": 106177002, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0263}
+{"at": "2026-12-13T00:15:17.652+00:00", "event": "backend_decided", "vacancy_id": 106027141, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0284}
+{"at": "2026-12-13T00:15:18.694+00:00", "event": "backend_decided", "vacancy_id": 106011110, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0156}
+{"at": "2026-12-13T00:15:19.717+00:00", "event": "backend_decided", "vacancy_id": 105968418, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0107}
+{"at": "2026-12-13T00:15:20.754+00:00", "event": "backend_decided", "vacancy_id": 105959736, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0142}
+{"at": "2026-12-13T00:15:21.789+00:00", "event": "backend_decided", "vacancy_id": 105934932, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0173}
+{"at": "2026-12-13T00:15:22.839+00:00", "event": "backend_decided", "vacancy_id": 105934558, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0236}
+{"at": "2026-12-13T00:15:23.901+00:00", "event": "backend_decided", "vacancy_id": 105933487, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "офис", "duration_seconds": 1.0133}
+{"at": "2026-12-13T00:15:24.946+00:00", "event": "backend_decided", "vacancy_id": 105914972, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "удалённо", "duration_seconds": 1.028}
+{"at": "2026-12-13T00:15:25.976+00:00", "event": "backend_decided", "vacancy_id": 105910948, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "не указано", "duration_seconds": 1.0185}
+{"at": "2026-12-13T00:15:27.023+00:00", "event": "backend_decided", "vacancy_id": 105789271, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0272}
+{"at": "2026-12-13T00:15:28.058+00:00", "event": "backend_decided", "vacancy_id": 104729374, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.026}
+{"at": "2026-12-13T00:15:29.101+00:00", "event": "backend_decided", "vacancy_id": 104598168, "model": "regex-ru-en-v1", "grade": "junior", "work_format": "гибрид", "duration_seconds": 1.0244}
+{"at": "2026-12-13T00:15:30.130+00:00", "event": "backend_decided", "vacancy_id": 103605799, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "офис", "duration_seconds": 1.0096}
+{"at": "2026-12-13T00:15:31.160+00:00", "event": "backend_decided", "vacancy_id": 103116237, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "удалённо", "duration_seconds": 1.0156}
+{"at": "2026-12-13T00:15:32.189+00:00", "event": "backend_decided", "vacancy_id": 102782076, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0166}
+{"at": "2026-12-13T00:15:33.225+00:00", "event": "backend_decided", "vacancy_id": 100308149, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "удалённо", "duration_seconds": 1.0204}
+{"at": "2026-12-13T00:15:34.266+00:00", "event": "backend_decided", "vacancy_id": 98954915, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "не указано", "duration_seconds": 1.0233}
+{"at": "2026-12-13T00:15:35.318+00:00", "event": "backend_decided", "vacancy_id": 67980553, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.0317}
+{"at": "2026-12-13T00:15:36.370+00:00", "event": "backend_decided", "vacancy_id": 67980377, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "офис", "duration_seconds": 1.029}
+{"at": "2026-12-13T00:15:37.414+00:00", "event": "backend_decided", "vacancy_id": 107154419, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.0141}
+{"at": "2026-12-13T00:15:38.441+00:00", "event": "backend_decided", "vacancy_id": 107153229, "model": "regex-ru-en-v1", "grade": "unknown", "work_format": "гибрид", "duration_seconds": 1.0129}
+{"at": "2026-12-13T00:15:39.490+00:00", "event": "backend_decided", "vacancy_id": 107152537, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "гибрид", "duration_seconds": 1.0359}
+{"at": "2026-12-13T00:15:40.526+00:00", "event": "backend_decided", "vacancy_id": 107148903, "model": "regex-ru-en-v1", "grade": "middle", "work_format": "удалённо", "duration_seconds": 1.011}
+{"at": "2026-12-13T00:15:41.553+00:00", "event": "backend_decided", "vacancy_id": 107141948, "model": "regex-ru-en-v1", "grade": "senior", "work_format": "гибрид", "duration_seconds": 1.0163}
+{"at": "2026-12-13T00:15:42.589+00:00", "event": "backend_decided", "vacancy_id": 107136372, "model": "regex-ru-en-v1", "grade": "lead", "work_format": "гибрид", "duration_seconds": 1.0159}
