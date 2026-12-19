@@ -1,0 +1,7 @@
+pyspark==4.0.1
+pyarrow==26.0.1
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+SQLAlchemy==2.1.10
+fastavro==1.12.1
+ipykernel
+pandas==3.1.2
